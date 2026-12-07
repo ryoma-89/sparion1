@@ -1,0 +1,42 @@
+{
+ "fp32": {
+  "mean_loss": 3.3377,
+  "size_mb": 2062.5,
+  "fineweb_edu": 3.0867,
+  "fineweb2_ja": 3.9614,
+  "wiki_ja": 3.4082,
+  "wiki_en": 2.8946
+ },
+ "int8_g128": {
+  "mean_loss": 3.3378,
+  "size_mb": 1047.6,
+  "fineweb_edu": 3.087,
+  "fineweb2_ja": 3.9614,
+  "wiki_ja": 3.4081,
+  "wiki_en": 2.8948
+ },
+ "int4_g128": {
+  "mean_loss": 3.3788,
+  "size_mb": 532.1,
+  "fineweb_edu": 3.1292,
+  "fineweb2_ja": 4.0002,
+  "wiki_ja": 3.4512,
+  "wiki_en": 2.9345
+ },
+ "int4_g64": {
+  "mean_loss": 3.3717,
+  "size_mb": 548.2,
+  "fineweb_edu": 3.1232,
+  "fineweb2_ja": 3.992,
+  "wiki_ja": 3.4439,
+  "wiki_en": 2.9277
+ },
+ "int4_g32": {
+  "mean_loss": 3.3631,
+  "size_mb": 580.4,
+  "fineweb_edu": 3.1142,
+  "fineweb2_ja": 3.9831,
+  "wiki_ja": 3.4349,
+  "wiki_en": 2.9201
+ }
+}

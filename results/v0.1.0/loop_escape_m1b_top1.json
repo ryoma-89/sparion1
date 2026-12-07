@@ -1,0 +1,494 @@
+{
+ "250M": {
+  "greedy": {
+   "n": 18,
+   "occurrence": 0.833,
+   "first_onset": 3.7,
+   "episodes": 15,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.833,
+   "loop_coverage": 0.804
+  },
+  "greedy|ja": {
+   "n": 12,
+   "occurrence": 0.917,
+   "first_onset": 4.6,
+   "episodes": 11,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.917,
+   "loop_coverage": 0.883
+  },
+  "greedy_rp1.2": {
+   "n": 18,
+   "occurrence": 0.5,
+   "first_onset": 54.2,
+   "episodes": 10,
+   "escape_rate": 0.1,
+   "locked_at_end": 0.5,
+   "loop_coverage": 0.283
+  },
+  "greedy_rp1.2|ja": {
+   "n": 12,
+   "occurrence": 0.667,
+   "first_onset": 61.0,
+   "episodes": 9,
+   "escape_rate": 0.111,
+   "locked_at_end": 0.667,
+   "loop_coverage": 0.343
+  },
+  "t0.7": {
+   "n": 18,
+   "occurrence": 0.5,
+   "first_onset": 36.7,
+   "episodes": 15,
+   "escape_rate": 0.533,
+   "locked_at_end": 0.389,
+   "loop_coverage": 0.258
+  },
+  "t0.7|ja": {
+   "n": 12,
+   "occurrence": 0.583,
+   "first_onset": 39.9,
+   "episodes": 13,
+   "escape_rate": 0.615,
+   "locked_at_end": 0.417,
+   "loop_coverage": 0.275
+  },
+  "t1.0": {
+   "n": 18,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t1.0|ja": {
+   "n": 12,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9": {
+   "n": 18,
+   "occurrence": 0.667,
+   "first_onset": 27.2,
+   "episodes": 15,
+   "escape_rate": 0.333,
+   "locked_at_end": 0.556,
+   "loop_coverage": 0.431
+  },
+  "t0.7_p0.9|ja": {
+   "n": 12,
+   "occurrence": 0.667,
+   "first_onset": 31.9,
+   "episodes": 11,
+   "escape_rate": 0.364,
+   "locked_at_end": 0.583,
+   "loop_coverage": 0.414
+  },
+  "t0.7_p0.9_rp1.1": {
+   "n": 18,
+   "occurrence": 0.278,
+   "first_onset": 30.0,
+   "episodes": 8,
+   "escape_rate": 0.5,
+   "locked_at_end": 0.222,
+   "loop_coverage": 0.16
+  },
+  "t0.7_p0.9_rp1.1|ja": {
+   "n": 12,
+   "occurrence": 0.333,
+   "first_onset": 35.2,
+   "episodes": 7,
+   "escape_rate": 0.571,
+   "locked_at_end": 0.25,
+   "loop_coverage": 0.169
+  },
+  "greedy|en": {
+   "n": 6,
+   "occurrence": 0.667,
+   "first_onset": 1.0,
+   "episodes": 4,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.667,
+   "loop_coverage": 0.647
+  },
+  "greedy_rp1.2|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 0.0,
+   "episodes": 1,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.167,
+   "loop_coverage": 0.162
+  },
+  "t0.7|en": {
+   "n": 6,
+   "occurrence": 0.333,
+   "first_onset": 25.5,
+   "episodes": 2,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.222
+  },
+  "t1.0|en": {
+   "n": 6,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9|en": {
+   "n": 6,
+   "occurrence": 0.667,
+   "first_onset": 17.8,
+   "episodes": 4,
+   "escape_rate": 0.25,
+   "locked_at_end": 0.5,
+   "loop_coverage": 0.467
+  },
+  "t0.7_p0.9_rp1.1|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 9.0,
+   "episodes": 1,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.167,
+   "loop_coverage": 0.143
+  }
+ },
+ "500M": {
+  "greedy": {
+   "n": 18,
+   "occurrence": 0.944,
+   "first_onset": 9.3,
+   "episodes": 17,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.944,
+   "loop_coverage": 0.868
+  },
+  "greedy|ja": {
+   "n": 12,
+   "occurrence": 0.917,
+   "first_onset": 12.1,
+   "episodes": 11,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.917,
+   "loop_coverage": 0.83
+  },
+  "greedy_rp1.2": {
+   "n": 18,
+   "occurrence": 0.333,
+   "first_onset": 29.3,
+   "episodes": 7,
+   "escape_rate": 0.286,
+   "locked_at_end": 0.278,
+   "loop_coverage": 0.236
+  },
+  "greedy_rp1.2|ja": {
+   "n": 12,
+   "occurrence": 0.333,
+   "first_onset": 34.2,
+   "episodes": 5,
+   "escape_rate": 0.4,
+   "locked_at_end": 0.25,
+   "loop_coverage": 0.227
+  },
+  "t0.7": {
+   "n": 18,
+   "occurrence": 0.389,
+   "first_onset": 36.3,
+   "episodes": 11,
+   "escape_rate": 0.636,
+   "locked_at_end": 0.222,
+   "loop_coverage": 0.19
+  },
+  "t0.7|ja": {
+   "n": 12,
+   "occurrence": 0.5,
+   "first_onset": 34.3,
+   "episodes": 10,
+   "escape_rate": 0.7,
+   "locked_at_end": 0.25,
+   "loop_coverage": 0.265
+  },
+  "t1.0": {
+   "n": 18,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t1.0|ja": {
+   "n": 12,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9": {
+   "n": 18,
+   "occurrence": 0.667,
+   "first_onset": 34.8,
+   "episodes": 15,
+   "escape_rate": 0.467,
+   "locked_at_end": 0.444,
+   "loop_coverage": 0.379
+  },
+  "t0.7_p0.9|ja": {
+   "n": 12,
+   "occurrence": 0.833,
+   "first_onset": 30.2,
+   "episodes": 13,
+   "escape_rate": 0.538,
+   "locked_at_end": 0.5,
+   "loop_coverage": 0.481
+  },
+  "t0.7_p0.9_rp1.1": {
+   "n": 18,
+   "occurrence": 0.167,
+   "first_onset": 28.3,
+   "episodes": 3,
+   "escape_rate": 0.333,
+   "locked_at_end": 0.111,
+   "loop_coverage": 0.093
+  },
+  "t0.7_p0.9_rp1.1|ja": {
+   "n": 12,
+   "occurrence": 0.083,
+   "first_onset": 9.0,
+   "episodes": 1,
+   "escape_rate": 1.0,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.04
+  },
+  "greedy|en": {
+   "n": 6,
+   "occurrence": 1.0,
+   "first_onset": 4.2,
+   "episodes": 6,
+   "escape_rate": 0.0,
+   "locked_at_end": 1.0,
+   "loop_coverage": 0.943
+  },
+  "greedy_rp1.2|en": {
+   "n": 6,
+   "occurrence": 0.333,
+   "first_onset": 19.5,
+   "episodes": 2,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.255
+  },
+  "t0.7|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 48.0,
+   "episodes": 1,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.167,
+   "loop_coverage": 0.041
+  },
+  "t1.0|en": {
+   "n": 6,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9|en": {
+   "n": 6,
+   "occurrence": 0.333,
+   "first_onset": 57.5,
+   "episodes": 2,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.174
+  },
+  "t0.7_p0.9_rp1.1|en": {
+   "n": 6,
+   "occurrence": 0.333,
+   "first_onset": 38.0,
+   "episodes": 2,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.199
+  }
+ },
+ "1000M": {
+  "greedy": {
+   "n": 18,
+   "occurrence": 0.944,
+   "first_onset": 8.4,
+   "episodes": 19,
+   "escape_rate": 0.211,
+   "locked_at_end": 0.833,
+   "loop_coverage": 0.847
+  },
+  "greedy|ja": {
+   "n": 12,
+   "occurrence": 0.917,
+   "first_onset": 7.8,
+   "episodes": 13,
+   "escape_rate": 0.308,
+   "locked_at_end": 0.75,
+   "loop_coverage": 0.827
+  },
+  "greedy_rp1.2": {
+   "n": 18,
+   "occurrence": 0.278,
+   "first_onset": 30.2,
+   "episodes": 6,
+   "escape_rate": 0.333,
+   "locked_at_end": 0.222,
+   "loop_coverage": 0.193
+  },
+  "greedy_rp1.2|ja": {
+   "n": 12,
+   "occurrence": 0.333,
+   "first_onset": 34.8,
+   "episodes": 5,
+   "escape_rate": 0.4,
+   "locked_at_end": 0.25,
+   "loop_coverage": 0.223
+  },
+  "t0.7": {
+   "n": 18,
+   "occurrence": 0.444,
+   "first_onset": 42.0,
+   "episodes": 9,
+   "escape_rate": 0.444,
+   "locked_at_end": 0.278,
+   "loop_coverage": 0.272
+  },
+  "t0.7|ja": {
+   "n": 12,
+   "occurrence": 0.5,
+   "first_onset": 53.8,
+   "episodes": 7,
+   "escape_rate": 0.571,
+   "locked_at_end": 0.25,
+   "loop_coverage": 0.254
+  },
+  "t1.0": {
+   "n": 18,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t1.0|ja": {
+   "n": 12,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9": {
+   "n": 18,
+   "occurrence": 0.5,
+   "first_onset": 45.4,
+   "episodes": 10,
+   "escape_rate": 0.6,
+   "locked_at_end": 0.222,
+   "loop_coverage": 0.268
+  },
+  "t0.7_p0.9|ja": {
+   "n": 12,
+   "occurrence": 0.667,
+   "first_onset": 45.8,
+   "episodes": 9,
+   "escape_rate": 0.556,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.384
+  },
+  "t0.7_p0.9_rp1.1": {
+   "n": 18,
+   "occurrence": 0.167,
+   "first_onset": 40.7,
+   "episodes": 3,
+   "escape_rate": 0.333,
+   "locked_at_end": 0.111,
+   "loop_coverage": 0.082
+  },
+  "t0.7_p0.9_rp1.1|ja": {
+   "n": 12,
+   "occurrence": 0.167,
+   "first_onset": 40.5,
+   "episodes": 2,
+   "escape_rate": 0.5,
+   "locked_at_end": 0.083,
+   "loop_coverage": 0.094
+  },
+  "greedy|en": {
+   "n": 6,
+   "occurrence": 1.0,
+   "first_onset": 9.5,
+   "episodes": 6,
+   "escape_rate": 0.0,
+   "locked_at_end": 1.0,
+   "loop_coverage": 0.889
+  },
+  "greedy_rp1.2|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 12.0,
+   "episodes": 1,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.167,
+   "loop_coverage": 0.132
+  },
+  "t0.7|en": {
+   "n": 6,
+   "occurrence": 0.333,
+   "first_onset": 6.5,
+   "episodes": 2,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.333,
+   "loop_coverage": 0.308
+  },
+  "t1.0|en": {
+   "n": 6,
+   "occurrence": 0.0,
+   "first_onset": null,
+   "episodes": 0,
+   "escape_rate": null,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.0
+  },
+  "t0.7_p0.9|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 43.0,
+   "episodes": 1,
+   "escape_rate": 1.0,
+   "locked_at_end": 0.0,
+   "loop_coverage": 0.035
+  },
+  "t0.7_p0.9_rp1.1|en": {
+   "n": 6,
+   "occurrence": 0.167,
+   "first_onset": 41.0,
+   "episodes": 1,
+   "escape_rate": 0.0,
+   "locked_at_end": 0.167,
+   "loop_coverage": 0.057
+  }
+ }
+}

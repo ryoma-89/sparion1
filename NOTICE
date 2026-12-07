@@ -1,0 +1,10 @@
+moe-1b-a200m (working name) — v0.1.0 Research Preview
+
+This project's model weights were trained on the following datasets:
+- FineWeb-Edu (HuggingFaceFW/fineweb-edu), licensed under ODC-By 1.0; use subject to Common Crawl's Terms of Use.
+- FineWeb-2 (HuggingFaceFW/fineweb-2), licensed under ODC-By 1.0; use subject to Common Crawl's Terms of Use.
+- Wikipedia (wikimedia/wikipedia, 20231101.ja and 20231101.en), text by Wikipedia contributors,
+  licensed under CC BY-SA 3.0/4.0 and GFDL.
+
+GGUF conversion targets llama.cpp (https://github.com/ggml-org/llama.cpp), MIT License,
+Copyright (c) 2023-2026 The ggml authors. llama.cpp is not included in this repository.

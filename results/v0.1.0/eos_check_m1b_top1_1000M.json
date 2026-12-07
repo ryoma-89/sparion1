@@ -1,0 +1,55 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "tokens": 1000079360,
+ "sources": {
+  "fineweb2_ja": {
+   "n": 24,
+   "p_eos_at_doc_end_mean": 0.266,
+   "p_eos_at_doc_end_median": 0.1032,
+   "eos_rank_at_doc_end_median": 2.0,
+   "eos_top10_rate": 0.75,
+   "p_eos_mid_doc_mean": 0.000971,
+   "head_nll_packed": 3.7245,
+   "head_nll_fresh": 3.8048,
+   "head_nll_diff_packed_minus_fresh": -0.0804,
+   "head_nll_diff_sd": 0.1134
+  },
+  "wiki_ja": {
+   "n": 24,
+   "p_eos_at_doc_end_mean": 0.5815,
+   "p_eos_at_doc_end_median": 0.685,
+   "eos_rank_at_doc_end_median": 1.0,
+   "eos_top10_rate": 1.0,
+   "p_eos_mid_doc_mean": 0.001787,
+   "head_nll_packed": 2.9544,
+   "head_nll_fresh": 3.1303,
+   "head_nll_diff_packed_minus_fresh": -0.1759,
+   "head_nll_diff_sd": 0.0681
+  },
+  "fineweb_edu": {
+   "n": 24,
+   "p_eos_at_doc_end_mean": 0.1828,
+   "p_eos_at_doc_end_median": 0.0797,
+   "eos_rank_at_doc_end_median": 2.0,
+   "eos_top10_rate": 0.875,
+   "p_eos_mid_doc_mean": 0.000777,
+   "head_nll_packed": 3.2765,
+   "head_nll_fresh": 3.3209,
+   "head_nll_diff_packed_minus_fresh": -0.0444,
+   "head_nll_diff_sd": 0.0446
+  },
+  "wiki_en": {
+   "n": 24,
+   "p_eos_at_doc_end_mean": 0.2775,
+   "p_eos_at_doc_end_median": 0.2484,
+   "eos_rank_at_doc_end_median": 2.0,
+   "eos_top10_rate": 1.0,
+   "p_eos_mid_doc_mean": 0.001793,
+   "head_nll_packed": 2.6333,
+   "head_nll_fresh": 2.7553,
+   "head_nll_diff_packed_minus_fresh": -0.1219,
+   "head_nll_diff_sd": 0.0949
+  }
+ }
+}

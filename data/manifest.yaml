@@ -1,0 +1,48 @@
+# データソース台帳。ライセンスは DATASETS.md に詳細を記載。
+# split: train ソースは文書ハッシュで train/val を分離。test は独立ファイル (開発中は参照しない)。
+sources:
+  - name: fineweb_edu
+    repo: HuggingFaceFW/fineweb-edu
+    license: ODC-BY-1.0
+    lang: en
+    text_field: text
+    sets: [phase1]
+    files:
+      - sample/10BT/000_00000.parquet
+      - sample/10BT/001_00000.parquet
+  - name: fineweb2_ja
+    repo: HuggingFaceFW/fineweb-2
+    license: ODC-BY-1.0
+    lang: ja
+    text_field: text
+    sets: [phase1]
+    files:
+      - data/jpn_Jpan/train/000_00000.parquet
+  - name: fineweb2_ja_test
+    repo: HuggingFaceFW/fineweb-2
+    license: ODC-BY-1.0
+    lang: ja
+    text_field: text
+    role: test
+    sets: [phase1]
+    files:
+      - data/jpn_Jpan/test/000_00000.parquet
+  - name: wiki_ja
+    repo: wikimedia/wikipedia
+    license: CC-BY-SA-4.0
+    lang: ja
+    text_field: text
+    sets: [phase1]
+    files:
+      - 20231101.ja/train-00000-of-00015.parquet
+      - 20231101.ja/train-00001-of-00015.parquet
+      - 20231101.ja/train-00002-of-00015.parquet
+  - name: wiki_en
+    repo: wikimedia/wikipedia
+    license: CC-BY-SA-4.0
+    lang: en
+    text_field: text
+    sets: [phase1]
+    files:
+      - 20231101.en/train-00000-of-00041.parquet
+      - 20231101.en/train-00001-of-00041.parquet

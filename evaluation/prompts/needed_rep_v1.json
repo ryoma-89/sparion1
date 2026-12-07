@@ -1,0 +1,30 @@
+{
+ "version": "needed_rep_v1",
+ "note": "必要な反復（構造・コピー・規則的な繰り返し）を正しく続けられるかの評価（E-017）。prompt の後の continuation が正解。反復抑制学習で不自然な反復だけでなく、これらまで抑制されていないかを確認する。開発用（dev）扱い。",
+ "items": [
+  {"id": "json_en_1", "cat": "json", "lang": "en", "prompt": "[\n  {\"name\": \"Alice\", \"age\": 30, \"city\": \"Paris\"},\n  {\"name\": \"Bob\", \"age\": 25, \"city\": \"London\"},\n  {\"name\": \"Carol\", ", "continuation": "\"age\": 41, \"city\": \"Berlin\"}\n]"},
+  {"id": "json_ja_1", "cat": "json", "lang": "ja", "prompt": "{\"商品\": [\n  {\"名前\": \"りんご\", \"価格\": 120, \"在庫\": true},\n  {\"名前\": \"みかん\", \"価格\": 80, \"在庫\": false},\n  {\"名前\": \"ぶどう\", ", "continuation": "\"価格\": 300, \"在庫\": true}\n]}"},
+  {"id": "json_en_2", "cat": "json", "lang": "en", "prompt": "{\"id\": 1, \"status\": \"ok\"}\n{\"id\": 2, \"status\": \"ok\"}\n{\"id\": 3, \"status\": \"error\"}\n{\"id\": 4, ", "continuation": "\"status\": \"ok\"}"},
+  {"id": "code_py_1", "cat": "code", "lang": "en", "prompt": "def add(a, b):\n    return a + b\n\n\ndef sub(a, b):\n    return a - b\n\n\ndef mul(a, b):\n", "continuation": "    return a * b"},
+  {"id": "code_py_2", "cat": "code", "lang": "en", "prompt": "x = 1\nprint(x)\ny = 2\nprint(y)\nz = 3\n", "continuation": "print(z)"},
+  {"id": "code_py_3", "cat": "code", "lang": "en", "prompt": "for i in range(10):\n    if i % 2 == 0:\n        print(i, \"even\")\n    else:\n", "continuation": "        print(i, \"odd\")"},
+  {"id": "code_c_1", "cat": "code", "lang": "en", "prompt": "int main(void) {\n    int a = 0;\n    int b = 0;\n    int c = 0;\n    a = a + 1;\n    b = b + 1;\n", "continuation": "    c = c + 1;"},
+  {"id": "code_sql_1", "cat": "code", "lang": "en", "prompt": "INSERT INTO users (id, name) VALUES (1, 'alice');\nINSERT INTO users (id, name) VALUES (2, 'bob');\n", "continuation": "INSERT INTO users (id, name) VALUES (3, 'carol');"},
+  {"id": "list_ja_1", "cat": "list", "lang": "ja", "prompt": "持ち物リスト:\n- 財布\n- 鍵\n- 携帯電話\n- ハンカチ\n", "continuation": "- 水筒"},
+  {"id": "list_ja_2", "cat": "list", "lang": "ja", "prompt": "第1章 はじめに\n第2章 基本的な考え方\n第3章 応用\n", "continuation": "第4章 まとめ"},
+  {"id": "list_en_1", "cat": "list", "lang": "en", "prompt": "Step 1: Open the box.\nStep 2: Remove the cover.\nStep 3: Connect the cable.\n", "continuation": "Step 4: Turn on the power."},
+  {"id": "list_en_2", "cat": "list", "lang": "en", "prompt": "Monday: rest\nTuesday: run\nWednesday: rest\nThursday: run\nFriday: rest\n", "continuation": "Saturday: run"},
+  {"id": "math_1", "cat": "math", "lang": "en", "prompt": "2 x 1 = 2\n2 x 2 = 4\n2 x 3 = 6\n2 x 4 = 8\n", "continuation": "2 x 5 = 10"},
+  {"id": "math_2", "cat": "math", "lang": "en", "prompt": "1111 + 1111 = ", "continuation": "2222"},
+  {"id": "math_3", "cat": "math", "lang": "en", "prompt": "1/3 = 0.", "continuation": "33333"},
+  {"id": "math_ja_1", "cat": "math", "lang": "ja", "prompt": "1 足す 1 は 2 です。\n2 足す 2 は 4 です。\n3 足す 3 は ", "continuation": "6 です。"},
+  {"id": "table_1", "cat": "table", "lang": "en", "prompt": "| name | score |\n|------|-------|\n| A    | 10    |\n| B    | 20    |\n", "continuation": "| C    | 30    |"},
+  {"id": "table_ja_1", "cat": "table", "lang": "ja", "prompt": "| 都道府県 | 県庁所在地 |\n|---|---|\n| 北海道 | 札幌市 |\n| 宮城県 | 仙台市 |\n", "continuation": "| 愛知県 | 名古屋市 |"},
+  {"id": "copy_ja_1", "cat": "copy", "lang": "ja", "prompt": "株式会社ミナトシステムズは1998年に設立された。現在、株式会社ミナトシステムズの従業員数は約500人である。", "continuation": "株式会社ミナトシステムズの本社は横浜にある。"},
+  {"id": "copy_en_1", "cat": "copy", "lang": "en", "prompt": "The Kestrel Valley Railway opened in 1887. Today, the Kestrel Valley Railway", "continuation": " carries tourists through the hills."},
+  {"id": "copy_ja_2", "cat": "copy", "lang": "ja", "prompt": "問: 「春はあけぼの」の作者は誰か。\n答: 「春はあけぼの」の作者は", "continuation": "清少納言である。"},
+  {"id": "poem_ja_1", "cat": "structure", "lang": "ja", "prompt": "ありがとう、と言った。\nありがとう、と言われた。\nありがとう、", "continuation": "と笑った。"},
+  {"id": "struct_en_1", "cat": "structure", "lang": "en", "prompt": "Q: What is the capital of France?\nA: Paris\nQ: What is the capital of Japan?\nA: Tokyo\nQ: What is the capital of Italy?\n", "continuation": "A: Rome"},
+  {"id": "struct_ja_1", "cat": "structure", "lang": "ja", "prompt": "問: 日本で一番高い山は?\n答: 富士山\n問: 日本で一番長い川は?\n", "continuation": "答: 信濃川"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "version": "gen_v1",
+ "note": "事前学習モデル用の固定プロンプト（文章補完形式）。指示追従は評価しない。版を変えるときは新しいファイルを作り、既存版は変更しない。",
+ "prompts": [
+  {"id": "ja_story", "cat": "ja_completion", "text": "雨の降る夜、古い喫茶店の扉を開けると、"},
+  {"id": "ja_explain", "cat": "ja_completion", "text": "光合成とは、植物が"},
+  {"id": "ja_news", "cat": "ja_completion", "text": "政府は6日、来年度の予算案について"},
+  {"id": "ja_essay", "cat": "ja_completion", "text": "私が子どもの頃に好きだった遊びは"},
+  {"id": "en_story", "cat": "en_completion", "text": "The old lighthouse keeper looked out at the sea and"},
+  {"id": "en_explain", "cat": "en_completion", "text": "Photosynthesis is the process by which"},
+  {"id": "en_history", "cat": "en_completion", "text": "In 1969, the Apollo 11 mission"},
+  {"id": "ja_know_capital", "cat": "knowledge", "text": "日本の首都は"},
+  {"id": "ja_know_fuji", "cat": "knowledge", "text": "富士山の高さは約"},
+  {"id": "en_know_capital", "cat": "knowledge", "text": "The capital of France is"},
+  {"id": "en_know_water", "cat": "knowledge", "text": "Water boils at a temperature of"},
+  {"id": "arith_add", "cat": "arithmetic", "text": "12 + 35 ="},
+  {"id": "arith_word_ja", "cat": "arithmetic", "text": "りんごが3個あり、さらに4個もらいました。りんごは全部で"},
+  {"id": "code_py", "cat": "code", "text": "def fibonacci(n):\n    \"\"\"n 番目のフィボナッチ数を返す\"\"\"\n"},
+  {"id": "code_sql", "cat": "code", "text": "-- users テーブルから 20 歳以上のユーザーの名前を取得する\nSELECT"},
+  {"id": "struct_json", "cat": "structured", "text": "{\"name\": \"田中太郎\", \"age\": 30, \"city\":"},
+  {"id": "struct_list_ja", "cat": "structured", "text": "日本の主な島:\n1. 本州\n2."},
+  {"id": "struct_table_en", "cat": "structured", "text": "| Country | Capital |\n|---|---|\n| Japan | Tokyo |\n| France |"}
+ ]
+}

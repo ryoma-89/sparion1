@@ -1,0 +1,18 @@
+{
+ "version": "showcase_v1",
+ "note": "1B 到達時の生成例の報告用（人が読んで品質を確認する）。評価指標には使わない。gen_v1 に無い論理・追加の知識/コードを補う。",
+ "prompts": [
+  {"id": "ja_logic_syllogism", "cat": "logic", "text": "すべての鳥には羽がある。ペンギンは鳥である。したがって、ペンギンには"},
+  {"id": "ja_logic_order", "cat": "logic", "text": "太郎は花子より背が高い。花子は次郎より背が高い。3人の中で一番背が高いのは"},
+  {"id": "en_logic_syllogism", "cat": "logic", "text": "All mammals breathe air. A whale is a mammal. Therefore, a whale"},
+  {"id": "en_logic_order", "cat": "logic", "text": "Tom is older than Anna. Anna is older than Ben. The youngest of the three is"},
+  {"id": "ja_know_history", "cat": "knowledge", "text": "江戸幕府を開いたのは"},
+  {"id": "ja_know_science", "cat": "knowledge", "text": "水は酸素と"},
+  {"id": "en_know_science", "cat": "knowledge", "text": "The largest planet in the solar system is"},
+  {"id": "en_know_author", "cat": "knowledge", "text": "Romeo and Juliet was written by"},
+  {"id": "ja_completion_daily", "cat": "ja_completion", "text": "朝起きてカーテンを開けると、外は一面の雪だった。"},
+  {"id": "en_completion_daily", "cat": "en_completion", "text": "When I opened the door this morning, I found"},
+  {"id": "code_py_max", "cat": "code", "text": "def find_max(numbers):\n    \"\"\"Return the largest number in the list.\"\"\"\n"},
+  {"id": "code_py_reverse", "cat": "code", "text": "# 文字列を逆順にする関数\ndef reverse_string(s):\n"}
+ ]
+}

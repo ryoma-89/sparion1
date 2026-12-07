@@ -1,0 +1,494 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "step": 7630,
+ "tokens": 1000079360,
+ "prompts_version": "gen_v1",
+ "settings": [
+  {
+   "name": "greedy",
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "seed": 0
+  },
+  {
+   "name": "sample_t0.7",
+   "temperature": 0.7,
+   "top_p": 0.9,
+   "seed": 1234
+  }
+ ],
+ "max_new": 64,
+ "device": "cuda",
+ "outputs": [
+  {
+   "id": "ja_story",
+   "cat": "ja_completion",
+   "prompt": "雨の降る夜、古い喫茶店の扉を開けると、",
+   "greedy": "そこには、大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.9508,
+    "distinct1": 0.0469,
+    "distinct2": 0.0476,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "そこに、すぐに「アハハ」と声をかけた。\n「はぁ、もう酔っぱらったので、何の用もない」と、奥へ進むと、新しい喫茶店の扉を開けると、そこには、無数の、アハハがやってくる。\n「アハハ、アハハ、ア",
+   "sample_t0.7_metrics": {
+    "n": 63,
+    "rep4": 0.0667,
+    "distinct1": 0.5873,
+    "distinct2": 0.7903,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_explain",
+   "cat": "ja_completion",
+   "prompt": "光合成とは、植物が",
+   "greedy": "成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.9016,
+    "distinct1": 0.0938,
+    "distinct2": 0.0952,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "本来持っている性質を分解する酵素（ルビーやアセチル化など）である。このルビーは、1971年にマンデラの誘電体として知られるようになり、このルビーは1980年にマンデラの誘電体として誕生し、1982",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.1148,
+    "distinct1": 0.6406,
+    "distinct2": 0.746,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_news",
+   "cat": "ja_completion",
+   "prompt": "政府は6日、来年度の予算案について",
+   "greedy": "、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.7541,
+    "distinct1": 0.2031,
+    "distinct2": 0.2222,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "「閣議決定が否決された」と報告。議会も出席した。\n本会議で、参院予算案は「閣議決定の否決」と表示された。審議については、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.1475,
+    "distinct1": 0.5469,
+    "distinct2": 0.7143,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_essay",
+   "cat": "ja_completion",
+   "prompt": "私が子どもの頃に好きだった遊びは",
+   "greedy": "、大人になっても楽しめるものばかりでした。でも、大人になっても楽しめるものばかりでした。大人になっても、大人になっても楽しめるものばかりでした。\n「大人になっても楽しめるもの」を、子どもたちに楽しんで欲しい\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.459,
+    "distinct1": 0.2812,
+    "distinct2": 0.381,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "、結局、大人には真似できないんです。子供を大人でもよみがえらせるために、大きくなったら、子どもの遊びといえば遊びなんですけど、大人の遊びというと、私みたいな年齢は20歳を過ぎている気がしますが、大人には、大人には真似できないということで、大人には真似できないということもあります",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.082,
+    "distinct1": 0.6406,
+    "distinct2": 0.8254,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_story",
+   "cat": "en_completion",
+   "prompt": "The old lighthouse keeper looked out at the sea and",
+   "greedy": " saw a large wave of lightning. He saw a large wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.7377,
+    "distinct1": 0.1562,
+    "distinct2": 0.1905,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " found a crab in the water. He thought that it was a giant crab, and the lighthouse keeper wanted to know if the keeper had seen a crab, or if he knew if the keeper had seen a crab. He found a crab in the water, and the k",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.1639,
+    "distinct1": 0.4688,
+    "distinct2": 0.6349,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_explain",
+   "cat": "en_completion",
+   "prompt": "Photosynthesis is the process by which",
+   "greedy": " the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.9508,
+    "distinct1": 0.0469,
+    "distinct2": 0.0476,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " water is lost, but the water is lost as the temperature increases, and the water is lost. The water is lost because the water is not treated and the water is not passed through the digestive system, and the water is lost because the water is lost because the water is lost.\nRenewable water is",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.2623,
+    "distinct1": 0.3906,
+    "distinct2": 0.5397,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_history",
+   "cat": "en_completion",
+   "prompt": "In 1969, the Apollo 11 mission",
+   "greedy": " was cancelled. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on ",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.6557,
+    "distinct1": 0.2656,
+    "distinct2": 0.3016,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " was cancelled because of the high-profile tug-of-war, and the mission was cancelled. On April 12, 1970, the American Reconnaissance Agency (ARIA) ordered the deployment of the Apollo 11 mission to Siberia",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.0164,
+    "distinct1": 0.7031,
+    "distinct2": 0.9048,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_know_capital",
+   "cat": "knowledge",
+   "prompt": "日本の首都は",
+   "greedy": "、首都の首都である。首都は首都の首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.8361,
+    "distinct1": 0.0938,
+    "distinct2": 0.127,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "中華人民共和国であり、日本統治時代に中国の首都となった。\n中国\n 北京\n 陝西\n 陝西\n 北京\n 陝南\n 陝西\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 陝南\n 北",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.541,
+    "distinct1": 0.3125,
+    "distinct2": 0.3492,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_know_fuji",
+   "cat": "knowledge",
+   "prompt": "富士山の高さは約",
+   "greedy": "100メートル、高度約100メートル。1990年（平成2年）10月1日、高度約100メートルの100メートルを1日平均で100メートルに昇圧した。高度約100メートルの100メートル",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.2459,
+    "distinct1": 0.3594,
+    "distinct2": 0.5714,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "60メートルあり、約1000mの雪を舞う。天竜川の上流には、かつて豊後国（現在の豊後国）が築いた高さを記念する碑文が建立されている。現在、高さは約19メートルあり、約1000mの",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.1148,
+    "distinct1": 0.6406,
+    "distinct2": 0.7937,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.029
+   }
+  },
+  {
+   "id": "en_know_capital",
+   "cat": "knowledge",
+   "prompt": "The capital of France is",
+   "greedy": " the city of Paris. The city is located in the middle of the country, and is the site of the famous Battle of the Bulge. The city is also the site of the Battle of the Bulge, which took place on 12 March 1714. The city is also the site of",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.1475,
+    "distinct1": 0.4531,
+    "distinct2": 0.6825,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " not only the largest but also the largest. A notable feature of this region is the map of the city of Toulouse. It is also a site of a European tradition and a popular summer destination.\nThe city of Toulouse is located in the centre of the city of Toulouse, the largest city",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.0984,
+    "distinct1": 0.5469,
+    "distinct2": 0.8095,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_know_water",
+   "cat": "knowledge",
+   "prompt": "Water boils at a temperature of",
+   "greedy": " 1000 °C. The boilers are 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 10",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.7213,
+    "distinct1": 0.1875,
+    "distinct2": 0.2222,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " around 1280 K. The boils were not damaged by the floods, so the boils were replaced with the boilers, and a final boilers were installed. The boilers were replaced with a 12-inch boilers and a 12-inch bo",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.082,
+    "distinct1": 0.4688,
+    "distinct2": 0.6349,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "arith_add",
+   "cat": "arithmetic",
+   "prompt": "12 + 35 =",
+   "greedy": " 12.56 + 35 = 12.56 + 35 = 12.56 + 35 = 12.56 + 35 = 12.57 + 35 = 12.58 + 3",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.6885,
+    "distinct1": 0.1719,
+    "distinct2": 0.2381,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": " 19 + 19 + 24 = 24 + 28 + 29 + 31 + 39 + 43 + 112 + 135 + 150 + 160 + 173 + 18",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.0656,
+    "distinct1": 0.2031,
+    "distinct2": 0.5238,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "arith_word_ja",
+   "cat": "arithmetic",
+   "prompt": "りんごが3個あり、さらに4個もらいました。りんごは全部で",
+   "greedy": "10個でした。りんごは1個につき1個でした。\nりんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.6885,
+    "distinct1": 0.1562,
+    "distinct2": 0.2222,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": "6個ありました。おやつにりんごは3個でした。\n3個は食べられないので、りんごは3個で食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.4918,
+    "distinct1": 0.2812,
+    "distinct2": 0.3968,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "code_py",
+   "cat": "code",
+   "prompt": "def fibonacci(n):\n    \"\"\"n 番目のフィボナッチ数を返す\"\"\"\n",
+   "greedy": "    \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.9508,
+    "distinct1": 0.0469,
+    "distinct2": 0.0476,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": "    \"\"\" のとき\" と \"\" に\" のとき\" を表す\"\" の値を返す\" \"\"\n    \"\" において\" を表す\" を表す\" \"\" に\" を表す\" \"\" を表す\" \"\" \"\" に\" を表す\" \"\" を表す\"",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.3279,
+    "distinct1": 0.2188,
+    "distinct2": 0.3492,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "code_sql",
+   "cat": "code",
+   "prompt": "-- users テーブルから 20 歳以上のユーザーの名前を取得する\nSELECT",
+   "greedy": " 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nS",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.6393,
+    "distinct1": 0.2031,
+    "distinct2": 0.3175,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": " MARYLETTER\nMARYLETTERSELECT\nJELETTERSELECT\nSELECT MARYLETTER\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.5902,
+    "distinct1": 0.1875,
+    "distinct2": 0.2698,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "struct_json",
+   "cat": "structured",
+   "prompt": "{\"name\": \"田中太郎\", \"age\": 30, \"city\":",
+   "greedy": " 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": ",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.8525,
+    "distinct1": 0.1406,
+    "distinct2": 0.1429,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": " 30, \"city\": 31, \"city\": 32, \"city\": 33, \"city\": 34, \"city\": 35, \"city\": 36, \"city\": ",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.4754,
+    "distinct1": 0.2188,
+    "distinct2": 0.3333,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "struct_list_ja",
+   "cat": "structured",
+   "prompt": "日本の主な島:\n1. 本州\n2.",
+   "greedy": " 四国\n3. 九州\n4. 熊本\n5. 熊本\n6. 熊本\n7. 熊本\n8. 熊本\n9. 熊本\n10. 熊本\n11. 熊本\n12. 熊本\n13. 熊本\n14",
+   "greedy_metrics": {
+    "n": 63,
+    "rep4": 0.2167,
+    "distinct1": 0.254,
+    "distinct2": 0.4839,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": " 四国\n3. 九州\n4. 九州北部\n5. 宮崎県\n6. 鹿児島県\n7. 沖縄県\n8. 熊本県\n9. 熊本県\n10. 熊本県\n11. 熊本県\n12. 熊本県\n13. 熊本県\n1",
+   "sample_t0.7_metrics": {
+    "n": 62,
+    "rep4": 0.1525,
+    "distinct1": 0.3226,
+    "distinct2": 0.6066,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "struct_table_en",
+   "cat": "structured",
+   "prompt": "| Country | Capital |\n|---|---|\n| Japan | Tokyo |\n| France |",
+   "greedy": " Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan",
+   "greedy_metrics": {
+    "n": 64,
+    "rep4": 0.918,
+    "distinct1": 0.0625,
+    "distinct2": 0.0794,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": " Italy ||\n| 1976: 254,000|\n| 1976: 249,000|\n| 1976: 232,000|\n| 1976: 226,0",
+   "sample_t0.7_metrics": {
+    "n": 64,
+    "rep4": 0.459,
+    "distinct1": 0.2656,
+    "distinct2": 0.4286,
+    "loop": false,
+    "lang": null,
+    "lang_mix": null
+   }
+  }
+ ],
+ "elapsed_s": 47.14769911766052,
+ "repetition_summary": {
+  "greedy": {
+   "rep4": 0.6842,
+   "distinct2": 0.2456,
+   "loop_rate": 0.6111,
+   "n": 18,
+   "lang_mix_ja": 0.0,
+   "lang_mix_en": 0.0
+  },
+  "sample_t0.7": {
+   "rep4": 0.2362,
+   "distinct2": 0.5917,
+   "loop_rate": 0.0556,
+   "n": 18,
+   "lang_mix_ja": 0.0048,
+   "lang_mix_en": 0.0
+  }
+ }
+}

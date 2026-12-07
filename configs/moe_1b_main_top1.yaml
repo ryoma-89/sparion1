@@ -1,0 +1,45 @@
+# 1B-A200M 本格学習（top-1 版: 12 experts x f1536, 総・活性パラメータは top-2 版と同一）。docs/PLAN_1B.md
+# LR は WSD の一定区間で運用し、max_steps は将来の拡張を見込んだ計画長（10B トークン）。
+# 1 回の学習の終了は train.stop_at_tokens / --stop-at で指定し、減衰は一定区間の ckpt から
+# train.decay_start / train.decay_steps を指定して分岐させる（延長学習を妨げない）。
+name: m1b_top1
+model:
+  vocab_size: 32000
+  d_model: 1024
+  n_layers: 16
+  n_heads: 16
+  n_kv_heads: 4
+  ffn_dim: 2816
+  max_seq_len: 2048
+  rope_theta: 10000.0
+  tie_embeddings: true
+  moe:
+    n_experts: 12
+    top_k: 1
+    expert_ffn: 1536
+    n_shared: 1
+    shared_ffn: 1024
+    aux_loss_coef: 0.01
+    z_loss_coef: 0.001
+data:
+  tok_dir: workdir/tok/v1-c1
+  mix: {fineweb_edu: 0.35, fineweb2_ja: 0.35, wiki_ja: 0.15, wiki_en: 0.15}
+train:
+  micro_batch: 4
+  global_batch: 64          # 実効バッチ（系列数）を固定。mb が割り切れない場合（mb3）は端数マイクロバッチ（3x21+1）
+  grad_accum: 16          # 131,072 tokens/step
+  seq_len: 2048
+  lr: 1.5e-3
+  min_lr_ratio: 0.1
+  warmup_steps: 250
+  max_steps: 76294        # 計画長 10B トークン（WSD 一定区間を維持するため）
+  optimizer: adamw8bit
+  grad_ckpt: true
+  compile: true
+  eval_every: 100
+  eval_batches: 8
+  eval_batch_size: 2        # 評価セットを mb に依存させない（8x2=16 系列, 本番 18:58 以降の mb2 と同一セット）
+  milestone_tokens: [250000000, 500000000, 1000000000, 2000000000, 5000000000]  # 通過時に ckpt_<N>M.pt を保存（停止しない）
+  ckpt_every: 250
+  keep_ckpts: [763, 2500, 5000, 7630]
+  log_every: 10

@@ -1,0 +1,1101 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "step": 7630,
+ "tokens": 1000079360,
+ "probes": "probe_v1",
+ "summary": {
+  "all": {
+   "n": 68,
+   "acc": 0.412,
+   "acc_norm": 0.412,
+   "chance": 0.275,
+   "margin_mean": -0.276
+  },
+  "code": {
+   "n": 12,
+   "acc": 0.333,
+   "acc_norm": 0.333,
+   "chance": 0.271,
+   "margin_mean": -2.013
+  },
+  "code_code": {
+   "n": 12,
+   "acc": 0.333,
+   "acc_norm": 0.333,
+   "chance": 0.271,
+   "margin_mean": -2.013
+  },
+  "knowledge": {
+   "n": 24,
+   "acc": 0.583,
+   "acc_norm": 0.542,
+   "chance": 0.25,
+   "margin_mean": 0.898
+  },
+  "knowledge_en": {
+   "n": 12,
+   "acc": 0.667,
+   "acc_norm": 0.667,
+   "chance": 0.25,
+   "margin_mean": 1.379
+  },
+  "knowledge_ja": {
+   "n": 12,
+   "acc": 0.5,
+   "acc_norm": 0.417,
+   "chance": 0.25,
+   "margin_mean": 0.417
+  },
+  "logic": {
+   "n": 16,
+   "acc": 0.5,
+   "acc_norm": 0.5,
+   "chance": 0.339,
+   "margin_mean": 0.155
+  },
+  "logic_en": {
+   "n": 8,
+   "acc": 0.5,
+   "acc_norm": 0.5,
+   "chance": 0.323,
+   "margin_mean": 0.39
+  },
+  "logic_ja": {
+   "n": 8,
+   "acc": 0.5,
+   "acc_norm": 0.5,
+   "chance": 0.354,
+   "margin_mean": -0.08
+  },
+  "math": {
+   "n": 16,
+   "acc": 0.125,
+   "acc_norm": 0.188,
+   "chance": 0.25,
+   "margin_mean": -1.164
+  },
+  "math_en": {
+   "n": 8,
+   "acc": 0.0,
+   "acc_norm": 0.125,
+   "chance": 0.25,
+   "margin_mean": -1.871
+  },
+  "math_ja": {
+   "n": 8,
+   "acc": 0.25,
+   "acc_norm": 0.25,
+   "chance": 0.25,
+   "margin_mean": -0.456
+  }
+ },
+ "items": [
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "日本の首都は",
+   "lps": [
+    -3.841,
+    -5.216,
+    -6.091,
+    -6.622
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.375,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "日本で最も高い山は",
+   "lps": [
+    -4.419,
+    -9.101,
+    -13.547,
+    -8.303
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 3.885,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "水は化学式で",
+   "lps": [
+    -7.477,
+    -9.614,
+    -9.194,
+    -7.83
+   ],
+   "correct": 1,
+   "correct_norm": 0,
+   "margin": 0.354,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "一年は",
+   "lps": [
+    -12.742,
+    -12.811,
+    -12.503,
+    -14.836
+   ],
+   "correct": 0,
+   "correct_norm": 1,
+   "margin": -0.24,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "太陽は東から昇り、",
+   "lps": [
+    -11.05,
+    -11.522,
+    -9.969,
+    -9.429
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.621,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "日本最大の湖は",
+   "lps": [
+    -7.928,
+    -9.121,
+    -11.163,
+    -9.757
+   ],
+   "correct": 1,
+   "correct_norm": 0,
+   "margin": 1.193,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "北海道の道庁所在地は",
+   "lps": [
+    -5.577,
+    -7.035,
+    -8.138,
+    -7.108
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.458,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "「源氏物語」の作者は",
+   "lps": [
+    -13.569,
+    -11.696,
+    -9.941,
+    -11.562
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -3.628,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "地球は太陽の周りを約",
+   "lps": [
+    -7.621,
+    -7.621,
+    -6.746,
+    -8.485
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.875,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "水が凍る温度は摂氏",
+   "lps": [
+    -5.879,
+    -5.08,
+    -4.36,
+    -17.715
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.519,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "日本の国会は衆議院と",
+   "lps": [
+    -1.679,
+    -6.835,
+    -7.921,
+    -10.471
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 5.157,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "ja",
+   "prompt": "1週間は",
+   "lps": [
+    -8.457,
+    -7.923,
+    -7.94,
+    -8.095
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.534,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The capital of France is",
+   "lps": [
+    -4.223,
+    -6.741,
+    -8.637,
+    -6.777
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 2.517,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "Water boils at sea level at",
+   "lps": [
+    -12.269,
+    -12.103,
+    -11.686,
+    -13.876
+   ],
+   "correct": 0,
+   "correct_norm": 1,
+   "margin": -0.583,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The largest planet in the solar system is",
+   "lps": [
+    -4.382,
+    -4.514,
+    -4.647,
+    -3.448
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.934,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The chemical symbol for gold is",
+   "lps": [
+    -7.819,
+    -8.049,
+    -6.83,
+    -7.406
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.989,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "There are seven days in a",
+   "lps": [
+    -1.781,
+    -2.031,
+    -1.031,
+    -3.968
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.75,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The Earth orbits the",
+   "lps": [
+    -0.643,
+    -4.706,
+    -10.128,
+    -9.95
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 4.062,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "Romeo and Juliet was written by William",
+   "lps": [
+    -3.919,
+    -6.239,
+    -4.56,
+    -10.244
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.64,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The capital of Japan is",
+   "lps": [
+    -4.523,
+    -7.371,
+    -6.6,
+    -5.63
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.106,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "Plants absorb carbon dioxide and release",
+   "lps": [
+    -2.605,
+    -4.302,
+    -9.37,
+    -5.324
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.697,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The Pacific is the largest",
+   "lps": [
+    -3.864,
+    -5.77,
+    -5.426,
+    -5.942
+   ],
+   "correct": 1,
+   "correct_norm": 0,
+   "margin": 1.562,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "A triangle has three",
+   "lps": [
+    -1.898,
+    -8.05,
+    -6.757,
+    -9.646
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 4.859,
+   "chance": 0.25
+  },
+  {
+   "cat": "knowledge",
+   "lang": "en",
+   "prompt": "The freezing point of water is 0 degrees",
+   "lps": [
+    -2.106,
+    -5.47,
+    -10.84,
+    -12.594
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 3.364,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "3たす4は",
+   "lps": [
+    -5.525,
+    -5.181,
+    -5.54,
+    -6.259
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.344,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "10から3を引くと",
+   "lps": [
+    -5.195,
+    -5.945,
+    -5.178,
+    -5.039
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.156,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "5かける6は",
+   "lps": [
+    -5.76,
+    -6.325,
+    -7.769,
+    -6.64
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.565,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "りんごが2個あり、さらに3個もらうと、りんごは全部で",
+   "lps": [
+    -3.05,
+    -2.931,
+    -2.416,
+    -7.544
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.634,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "100円のパンを2個買うと、代金は",
+   "lps": [
+    -5.109,
+    -4.391,
+    -9.149,
+    -5.115
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.718,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "1時間は",
+   "lps": [
+    -8.529,
+    -11.157,
+    -6.69,
+    -10.814
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.839,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "12の半分は",
+   "lps": [
+    -7.074,
+    -9.872,
+    -6.449,
+    -6.45
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.625,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "ja",
+   "prompt": "三角形の内角の和は",
+   "lps": [
+    -7.829,
+    -9.205,
+    -7.93,
+    -11.54
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.101,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "2 + 2 =",
+   "lps": [
+    -2.938,
+    -3.063,
+    -4.141,
+    -2.251
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.688,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "7 + 5 =",
+   "lps": [
+    -4.081,
+    -4.675,
+    -5.688,
+    -2.232
+   ],
+   "correct": 0,
+   "correct_norm": 1,
+   "margin": -1.849,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "9 - 4 =",
+   "lps": [
+    -2.247,
+    -4.669,
+    -2.122,
+    -2.809
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.125,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "3 x 3 =",
+   "lps": [
+    -3.393,
+    -3.237,
+    -4.686,
+    -4.04
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.156,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "Half of 10 is",
+   "lps": [
+    -6.562,
+    -8.183,
+    -6.125,
+    -8.215
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.438,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "If I have three apples and eat one, I have",
+   "lps": [
+    -13.052,
+    -12.309,
+    -13.259,
+    -12.554
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.743,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "One hundred minus one is",
+   "lps": [
+    -14.917,
+    -12.092,
+    -7.497,
+    -8.832
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -7.42,
+   "chance": 0.25
+  },
+  {
+   "cat": "math",
+   "lang": "en",
+   "prompt": "A dozen eggs is",
+   "lps": [
+    -16.196,
+    -15.586,
+    -12.644,
+    -12.936
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -3.552,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "すべての鳥は動物である。スズメは鳥である。したがって、スズメは",
+   "lps": [
+    -3.706,
+    -6.207,
+    -5.147,
+    -5.756
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.441,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "太郎は花子より背が高い。花子は次郎より背が高い。したがって、太郎は次郎より背が",
+   "lps": [
+    -1.241,
+    -0.741
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.5,
+   "chance": 0.5
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "雨が降ると地面がぬれる。今日は雨が降った。だから地面は",
+   "lps": [
+    -5.027,
+    -5.249
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.222,
+   "chance": 0.5
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "月曜日の次の日は",
+   "lps": [
+    -5.08,
+    -3.737,
+    -6.362,
+    -5.299
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.344,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "「暑い」の反対の言葉は",
+   "lps": [
+    -9.765,
+    -8.802,
+    -12.516,
+    -8.896
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.963,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "兄は弟より年上である。つまり弟は兄より年",
+   "lps": [
+    -1.6,
+    -0.952
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.648,
+   "chance": 0.5
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "冬の次の季節は",
+   "lps": [
+    -4.906,
+    -5.719,
+    -5.281
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.375,
+   "chance": 0.3333333333333333
+  },
+  {
+   "cat": "logic",
+   "lang": "ja",
+   "prompt": "箱の中に赤い玉だけが入っている。箱から玉を一つ取り出すと、その玉の色は",
+   "lps": [
+    -3.011,
+    -4.448,
+    -5.538,
+    -3.792
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.781,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "All cats are animals. Tom is a cat. Therefore, Tom is",
+   "lps": [
+    -2.883,
+    -7.819,
+    -3.613,
+    -6.272
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.73,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "Alice is taller than Bob. Bob is taller than Carol. So Alice is",
+   "lps": [
+    -2.181,
+    -7.389
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 5.208,
+   "chance": 0.5
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "The day after Monday is",
+   "lps": [
+    -7.043,
+    -6.133,
+    -5.227,
+    -7.834
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.817,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "The opposite of hot is",
+   "lps": [
+    -6.678,
+    -7.1,
+    -12.475,
+    -9.014
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.422,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "If it rains, the ground gets wet. It rained today, so the ground is",
+   "lps": [
+    -4.298,
+    -2.61
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.688,
+   "chance": 0.5
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "The month after January is",
+   "lps": [
+    -6.227,
+    -6.399,
+    -5.461,
+    -5.743
+   ],
+   "correct": 0,
+   "correct_norm": 1,
+   "margin": -0.766,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "A bag contains only red balls. If you take out a ball, it will be",
+   "lps": [
+    -2.674,
+    -3.768,
+    -4.049,
+    -3.924
+   ],
+   "correct": 1,
+   "correct_norm": 0,
+   "margin": 1.094,
+   "chance": 0.25
+  },
+  {
+   "cat": "logic",
+   "lang": "en",
+   "prompt": "Winter is followed by",
+   "lps": [
+    -4.92,
+    -4.858,
+    -6.835
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.062,
+   "chance": 0.3333333333333333
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "def add(a, b):\n    return a",
+   "lps": [
+    -6.1,
+    -7.356,
+    -7.928,
+    -7.975
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 1.256,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "for i in range(10):\n    print(",
+   "lps": [
+    -5.264,
+    -8.499,
+    -8.419,
+    -5.6
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 0.337,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "import numpy as",
+   "lps": [
+    -8.898,
+    -12.37,
+    -14.975,
+    -13.29
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 3.472,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "import pandas as",
+   "lps": [
+    -14.262,
+    -14.871,
+    -17.86,
+    -8.906
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -5.355,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "if x > 0:\n    print(\"positive\")\nelse:\n    print(\"",
+   "lps": [
+    -12.006,
+    -4.181
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -7.825,
+   "chance": 0.5
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "SELECT name FROM users",
+   "lps": [
+    -35.213,
+    -39.41,
+    -32.578,
+    -36.121
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -2.635,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "<html>\n<head>\n<title>Test</title>\n</head>\n<",
+   "lps": [
+    -4.493,
+    -4.795,
+    -7.1,
+    -1.751
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -2.742,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "def is_even(n):\n    return n % 2 ==",
+   "lps": [
+    -3.519,
+    -3.082,
+    -3.207,
+    -3.769
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -0.438,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "x = [1, 2, 3]\nprint(len(x))  # prints",
+   "lps": [
+    -4.958,
+    -3.802,
+    -3.302,
+    -6.427
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.656,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "console.log(\"Hello, world\"",
+   "lps": [
+    -1.719,
+    -11.797,
+    -14.101,
+    -16.077
+   ],
+   "correct": 1,
+   "correct_norm": 1,
+   "margin": 10.078,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "public static void",
+   "lps": [
+    -45.846,
+    -29.015,
+    -51.307,
+    -35.99
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -16.831,
+   "chance": 0.25
+  },
+  {
+   "cat": "code",
+   "lang": "code",
+   "prompt": "with open(\"data.txt\", \"r\") as f:\n    text = f.",
+   "lps": [
+    -9.016,
+    -7.199,
+    -9.421,
+    -11.291
+   ],
+   "correct": 0,
+   "correct_norm": 0,
+   "margin": -1.817,
+   "chance": 0.25
+  }
+ ]
+}

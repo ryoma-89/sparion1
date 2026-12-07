@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>moe-1b-a200m 文章補完デモ（llama.cpp / CPU）</title>
+<style>
+ body{font-family:system-ui,"Yu Gothic UI",sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#222}
+ textarea{width:100%;height:110px;font-size:15px;padding:8px;box-sizing:border-box}
+ .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:10px 0}
+ label{font-size:13px} input[type=number]{width:70px}
+ button{padding:6px 16px;font-size:14px;cursor:pointer}
+ #out{white-space:pre-wrap;border:1px solid #ccc;border-radius:6px;padding:12px;min-height:140px;font-size:15px;line-height:1.6}
+ #out .p{color:#888} #stat{font-size:13px;color:#555;margin-top:6px}
+ .ex button{font-size:12px;padding:3px 8px;margin:2px}
+ .note{font-size:12px;color:#666}
+</style>
+</head>
+<body>
+<h2>moe-1b-a200m v0.1.0（1.0B トークン版）文章補完デモ</h2>
+<p class="note">事前学習のみのモデル（指示追従はしません）。プロンプトの続きを書きます。llama-server を 127.0.0.1 で起動し、--path inference/demo で配信してください。</p>
+<div class="ex">例:
+ <button>雨の降る夜、古い喫茶店の扉を開けると、</button>
+ <button>光合成とは、植物が</button>
+ <button>日本の首都は</button>
+ <button>The old lighthouse keeper looked out at the sea and</button>
+ <button>In 1969, the Apollo 11 mission</button>
+ <button>def fibonacci(n):</button>
+</div>
+<textarea id="prompt">雨の降る夜、古い喫茶店の扉を開けると、</textarea>
+<div class="row">
+ <label>最大トークン <input type="number" id="n" value="128"></label>
+ <label>temperature <input type="number" id="t" value="0.7" step="0.1"></label>
+ <label>top_p <input type="number" id="tp" value="0.9" step="0.05"></label>
+ <label>repeat_penalty <input type="number" id="rp" value="1.0" step="0.05"></label>
+ <button id="go">生成</button><button id="stop">停止</button>
+</div>
+<p class="note">temperature 0 で greedy（繰り返しに陥りやすい）。既定の t0.7 / p0.9 は評価で使っている設定です。</p>
+<div id="out"></div>
+<div id="stat"></div>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.ex button').forEach(b=>b.onclick=()=>{$('prompt').value=b.textContent+(b.textContent.startsWith('def ')?'\n':'');});
+let ctrl=null;
+$('stop').onclick=()=>ctrl&&ctrl.abort();
+$('go').onclick=async()=>{
+  if(ctrl)ctrl.abort(); ctrl=new AbortController();
+  const prompt=$('prompt').value, out=$('out');
+  out.innerHTML=''; const ps=document.createElement('span'); ps.className='p'; ps.textContent=prompt; out.appendChild(ps);
+  const gen=document.createElement('span'); out.appendChild(gen); $('stat').textContent='生成中…';
+  const t=parseFloat($('t').value);
+  const body={prompt,n_predict:parseInt($('n').value),stream:true,cache_prompt:false,
+    temperature:t,top_p:parseFloat($('tp').value),top_k:0,min_p:0,repeat_penalty:parseFloat($('rp').value),repeat_last_n:64};
+  if(t<=0){body.temperature=-1;body.samplers=['top_k'];body.top_k=1;}
+  try{
+    const r=await fetch('/completion',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ctrl.signal});
+    const rd=r.body.getReader(), dec=new TextDecoder(); let buf='';
+    for(;;){const {done,value}=await rd.read(); if(done)break; buf+=dec.decode(value,{stream:true});
+      let i; while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i).trim(); buf=buf.slice(i+1);
+        if(!line.startsWith('data:'))continue; const d=JSON.parse(line.slice(5));
+        if(d.content)gen.textContent+=d.content;
+        if(d.stop&&d.timings){const tm=d.timings;
+          $('stat').textContent=`prompt ${tm.prompt_n} tok（${tm.prompt_per_second.toFixed(0)} tok/s） / 生成 ${tm.predicted_n} tok（${tm.predicted_per_second.toFixed(1)} tok/s）`;}}}
+  }catch(e){$('stat').textContent=e.name==='AbortError'?'停止しました':'エラー: '+e;}
+};
+</script>
+</body>
+</html>

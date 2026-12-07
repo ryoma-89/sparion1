@@ -1,0 +1,764 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "step": 7630,
+ "tokens": 1000079360,
+ "prompts": "gen_v1",
+ "max_new": 128,
+ "settings": [
+  {
+   "name": "greedy",
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "rp": 1.0
+  },
+  {
+   "name": "greedy_rp1.2",
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "rp": 1.2
+  },
+  {
+   "name": "t0.7",
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "rp": 1.0
+  },
+  {
+   "name": "t1.0",
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "rp": 1.0
+  },
+  {
+   "name": "t0.7_p0.9",
+   "temperature": 0.7,
+   "top_p": 0.9,
+   "rp": 1.0
+  },
+  {
+   "name": "t0.7_p0.9_rp1.1",
+   "temperature": 0.7,
+   "top_p": 0.9,
+   "rp": 1.1
+  }
+ ],
+ "seeds": [
+  1234,
+  1235,
+  1236
+ ],
+ "summary": {
+  "greedy": {
+   "n": 18,
+   "rep4": 0.8153,
+   "distinct2": 0.1362,
+   "conf_before_loop": 0.3527,
+   "conf_in_loop": 0.7638,
+   "p_eos_mean": 0.0007,
+   "p_eos_max": 0.0123,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.8267,
+     "loop_rate": 0.8333,
+     "loop_onset": 8.0,
+     "self_nll": 0.795
+    },
+    "en": {
+     "rep4": 0.8128,
+     "loop_rate": 0.8,
+     "loop_onset": 14.8,
+     "self_nll": 0.44
+    }
+   },
+   "loop_rate": 0.7778,
+   "loop_onset": 11.2778,
+   "self_nll": 0.5334,
+   "lang_mix_ja": 0.0,
+   "lang_mix_en": 0.0
+  },
+  "greedy_rp1.2": {
+   "n": 18,
+   "rep4": 0.327,
+   "distinct2": 0.5467,
+   "conf_before_loop": 0.3567,
+   "conf_in_loop": 0.6251,
+   "p_eos_mean": 0.0005,
+   "p_eos_max": 0.0119,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.1762,
+     "loop_rate": 0.0,
+     "loop_onset": 59.67,
+     "self_nll": 1.3222
+    },
+    "en": {
+     "rep4": 0.1034,
+     "loop_rate": 0.0,
+     "loop_onset": 42.4,
+     "self_nll": 1.2719
+    }
+   },
+   "loop_rate": 0.1667,
+   "loop_onset": 41.0556,
+   "self_nll": 1.0028,
+   "lang_mix_ja": 0.009,
+   "lang_mix_en": 0.0
+  },
+  "t0.7": {
+   "n": 54,
+   "rep4": 0.3541,
+   "distinct2": 0.4902,
+   "conf_before_loop": 0.3223,
+   "conf_in_loop": 0.5988,
+   "p_eos_mean": 0.0006,
+   "p_eos_max": 0.0363,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.2338,
+     "loop_rate": 0.1111,
+     "loop_onset": 54.06,
+     "self_nll": 1.9591
+    },
+    "en": {
+     "rep4": 0.2192,
+     "loop_rate": 0.0,
+     "loop_onset": 39.8,
+     "self_nll": 1.5429
+    }
+   },
+   "loop_rate": 0.1481,
+   "loop_onset": 36.1296,
+   "self_nll": 1.3527,
+   "lang_mix_ja": 0.008,
+   "lang_mix_en": 0.0
+  },
+  "t1.0": {
+   "n": 54,
+   "rep4": 0.0251,
+   "distinct2": 0.9211,
+   "conf_before_loop": 0.2086,
+   "conf_in_loop": 0.3111,
+   "p_eos_mean": 0.0007,
+   "p_eos_max": 0.0293,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.0067,
+     "loop_rate": 0.0,
+     "loop_onset": 111.83,
+     "self_nll": 4.6358
+    },
+    "en": {
+     "rep4": 0.0037,
+     "loop_rate": 0.0,
+     "loop_onset": 110.47,
+     "self_nll": 3.6446
+    }
+   },
+   "loop_rate": 0.0,
+   "loop_onset": 92.5556,
+   "self_nll": 3.9368,
+   "lang_mix_ja": 0.0263,
+   "lang_mix_en": 0.0023
+  },
+  "t0.7_p0.9": {
+   "n": 54,
+   "rep4": 0.4358,
+   "distinct2": 0.4051,
+   "conf_before_loop": 0.3395,
+   "conf_in_loop": 0.6708,
+   "p_eos_mean": 0.0004,
+   "p_eos_max": 0.0193,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.3589,
+     "loop_rate": 0.1111,
+     "loop_onset": 35.11,
+     "self_nll": 1.2773
+    },
+    "en": {
+     "rep4": 0.3611,
+     "loop_rate": 0.1333,
+     "loop_onset": 32.93,
+     "self_nll": 1.149
+    }
+   },
+   "loop_rate": 0.1852,
+   "loop_onset": 28.0556,
+   "self_nll": 0.9744,
+   "lang_mix_ja": 0.0008,
+   "lang_mix_en": 0.0
+  },
+  "t0.7_p0.9_rp1.1": {
+   "n": 54,
+   "rep4": 0.2103,
+   "distinct2": 0.6666,
+   "conf_before_loop": 0.3276,
+   "conf_in_loop": 0.5753,
+   "p_eos_mean": 0.0005,
+   "p_eos_max": 0.0125,
+   "by_lang": {
+    "ja": {
+     "rep4": 0.0965,
+     "loop_rate": 0.0556,
+     "loop_onset": 61.11,
+     "self_nll": 2.1689
+    },
+    "en": {
+     "rep4": 0.0763,
+     "loop_rate": 0.0,
+     "loop_onset": 54.27,
+     "self_nll": 1.6825
+    }
+   },
+   "loop_rate": 0.0741,
+   "loop_onset": 47.1481,
+   "self_nll": 1.5429,
+   "lang_mix_ja": 0.0077,
+   "lang_mix_en": 0.0
+  }
+ },
+ "samples": [
+  {
+   "id": "ja_story",
+   "setting": "greedy",
+   "text": "そこには、大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大きな大"
+  },
+  {
+   "id": "ja_story",
+   "setting": "greedy_rp1.2",
+   "text": "そこには「おやじさん」と書かれた看板が。その看板は、1960年（昭和35年）に建てられたもので、当時の雰囲気を色濃く残している。\n 1972年（昭和47年）\n 3月 - 1980年（昭和55年）に、日本テレビ系列で放送されたドラマ『花の生涯』（TBS系）で、主人公・藤堂一家の初恋相手である藤堂一夫を演じた。\n 1981年（昭和56年）\n 3月 - 1982年（昭和57"
+  },
+  {
+   "id": "ja_story",
+   "setting": "t0.7",
+   "text": "そこに聞こえてくるような不思議な音。その声には、大きな黒い雨粒が降っています。そのとき、その感覚はなくなっていたのでしょうか？ それとも、雨が降っている時にこの景色が聞こえてくるのでしょうか？\nその声は、暗闇の中を通り抜け、すぐ近くにコンビニのあるオフィス街を通り抜け、折れた空き地の中を通り抜け、一路郊外へと続く路地を進み、目の前を通り抜け、そのまま坂道を登っていくと、そこに大きな黒い雨粒が降っているのです。そのとき、そのとき何かが変わったかのように、僕には、小さな音だとして、僕"
+  },
+  {
+   "id": "ja_story",
+   "setting": "t1.0",
+   "text": "彼女を打つ手を止めるように手入力されて、そのまま、間もなく門扉はは屈むことなど無いに近い。そこへ、その悲しい経験を基に、セントラヴァススの副宅の中に現われたアルバートに知能がおかれる。その夜、橋を下りてすぐのとある扉をみない雨めしの別荘へと向かったアルバートは、一人でソラを使えと必死に逃げて行った。「金持ち」という言葉の通り古稀な資産家。何とかに長年勤めこんで来たのに、頭に残腹されてよく残りは $100にも減ってしまうくて"
+  },
+  {
+   "id": "ja_story",
+   "setting": "t0.7_p0.9",
+   "text": "そこに、すぐに「アハハ」と声をかけた。\n「はぁ、もう酔っぱらったので、何の用もない」と、奥へ進むと、新しい喫茶店の扉を開けると、そこには、無数の、アハハがやってくる。\n「アハハ、アハハ、アハハ、アハハ」\n「はぁ、アハハ、アハハ」\n「はぁ、アハハ、アハハ、アハハ」\n「はぁ、アハハ」\n「はぁ、アハハ、アハハ」\n「アハハ」\n「はぁ、"
+  },
+  {
+   "id": "ja_story",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "そこにいるのは私達だけだった。２時間半の猶予期間があったにもかかわらず、私はもう20日しか経たずにくれていた。\n私は女にはしんどいよと必死で言った。彼女もひとりだった。彼女は目を覚ましていた。私はまったく思いっきりこの場所で話した。彼女は私を待っていた。\n「お前はまた、きっともっとこの場所で話してくれた」それはまたあなたにお礼を言う。私たちに私にも私にもお礼を言う。私があなたのために私にそう言った。\nそしてその日は２時間続いた。私に言ってくださった。あなたは私の会いたかったんだ"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "greedy",
+   "text": "成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する過程で、植物が成長する"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "greedy_rp1.2",
+   "text": "成長する過程で生じた物質で、植物は成長し、成長すると共に成長する。この過程を「植物の成長」と呼ぶ。\n\n植物の成長\n植物の成長には、まず植物の成長と成長の2つの段階に分けられる。植物の成長には、まず植物の成長と成長の2つのステップがあり、それぞれの成長段階によって、植物の成長速度や成長速度が大きく変わる。そして成長速度も大きく変化する。成長速度が遅くなると、成長速度が遅くなるため、成長速度が遅くなると、成長速度が遅くなり、成長速度が遅くなると、成長速度が遅くなる。成長速度が遅くなると成長速度が遅くなると、成長速度が遅くなると成長"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "t0.7",
+   "text": "本来持っている性質を分解する酵素。自然に生成される物質なので、殺菌剤にも含まれます。また、農薬に含まれるので、農薬に含まれるか添加できないかは、全て天然の酵素に含まれているからです。主な成分は、ザクロ果実エキス、セイヨウノコギリソウエキス、クロスポリマー、クロスポリマー、ラズベリー、アボカド、アボカドエキス、アボカドエキス、セージエキス、オーロラエキス、ヒノキエキス、アボカドエキス、アボカドエキス、アボカドエキス、アボカドエキス、ア"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "t1.0",
+   "text": "熱編みをするときの筋肉の電気活性であると説かれている。短期集中で入るビタミンCは古来はMaenidaeといわれている。しかし新しい分類法として分類方法が普及して、リボンミールとは同義語として知られている。\n\nもともとのDPRX系統はアンヘルプタミン関連療法が発達しており、アンヘルプタミン作用とよばれる日本型抗生剤にAmintosinという薬剤が使われているが、これらは無効で、ピルビン作りには使いにくいとされる。\n\n吸収物質は中枢時に強性 possibility となり、刺激が加わる。"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "t0.7_p0.9",
+   "text": "本来持っている性質を分解する酵素（ルビーやアセチル化など）である。このルビーは、1971年にマンデラの誘電体として知られるようになり、このルビーは1980年にマンデラの誘電体として誕生し、1982年にマンデラの誘電体として誕生する。このルビーは、マンデラの誘電体として知られるようになる。1994年にはマンデラの誘電体として、マンデラの誘電体として、マンデラの誘電体として知られるようになる。\n\nマンデ"
+  },
+  {
+   "id": "ja_explain",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "体内で分解され生成される物質のこと。生物の代謝の過程で生じた物質です。\nこの生物を分解する時に、ある一定の時間をかけて自然に分解されてしまいます。\nこのような分解過程を経ることで、細胞の代謝を活発化させることができます。\nまた、生物の代謝を活発化させることで、代謝が活性化し、新たな生命活動に繋がります。\n生物の代謝を活発化させようとするためには、酵素の働きで免疫力がアップします。\n酵素の働きによって生じる生物を分解することで、生物の代謝をアップすることが可能になります。\n生物の代謝を活発化させようとするには、酵素の働きで免疫力をアップさせることが"
+  },
+  {
+   "id": "ja_news",
+   "setting": "greedy",
+   "text": "、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を可決した。予算案は、国税庁が予算案を"
+  },
+  {
+   "id": "ja_news",
+   "setting": "greedy_rp1.2",
+   "text": "「国税庁が求めるもの」として、「国税に関する基本的事項を遵守すべきである。国税庁は、国税に関する基本的事項を遵守すべきである。」と説明した。\n（中略） 政府の判断で国税庁の設置が決まる\n（中略） 国税庁設置法では、国税庁の設置基準に「国税に関する基本的事項を遵守すべきである。」と規定している。国税庁の設置基準には、国税庁の設置基準に「国税に関する基本的事項を遵守すべきである。」と記載されている。\n（"
+  },
+  {
+   "id": "ja_news",
+   "setting": "t0.7",
+   "text": "「村山談話」を可決、その後13日、予算案として提出。\n 1993年1月29日、衆議院予算案として提出。\n 1993年1月30日、衆議院予算案として提出。\n 1993年3月21日、衆議院予算案として提出。\n 1993年3月31日、衆議院予算案として提出。\n 1993年3月19日、衆議院予算案として提出。\n 1993年4月1日、衆議院予算案として提出。\n "
+  },
+  {
+   "id": "ja_news",
+   "setting": "t1.0",
+   "text": "「村庁は財政再建に方針を擁しており、予算案についてはすべて実際の適用に向けた）」として、5社合意に至った。\n■森喜喜子自治相とともに提供する「ご契約上の権利行使」 景気と景気回復の中での日常の経済安保実現を円滑にする\n森喜喜子説明会のプランは、「ご契約上の権利行使」だとされ、町民には事業や金融機関、政府や自治体、地域、団体、国民生活の再生や旅行・観光の有効な政策実現に向けた施策の提案などが行われた。\n次の住んで健康で、ご自身の安心を得られるのほか"
+  },
+  {
+   "id": "ja_news",
+   "setting": "t0.7_p0.9",
+   "text": "「閣議決定が否決された」と報告。議会も出席した。\n本会議で、参院予算案は「閣議決定の否決」と表示された。審議については、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- 予算案は、予算案のページを参照のこと。\n- "
+  },
+  {
+   "id": "ja_news",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "「再検討を」と発表しました。\n今回の申請では、本省庁、官民連携委員会、商工会議所などの地方自治組織も併せて建設業の助成金を活用するとの回答が出ています。\nまた、各省庁でも、建設業の助成金の活用を検討していることを明確化するなど進められました。\n今後も、全国で建設業の補助金活用が進むとともに、地元経済界も盛り返していくことが期待されています。\n（文：総務課・農林政策課総務係担当）\n■ 12月15日\n国土交通省 観光庁\n福岡県警\n福岡県警福岡署\n福岡県"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "greedy",
+   "text": "、大人になっても楽しめるものばかりでした。でも、大人になっても楽しめるものばかりでした。大人になっても、大人になっても楽しめるものばかりでした。\n「大人になっても楽しめるもの」を、子どもたちに楽しんで欲しい\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n大人になっても楽しめるもの\n"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "greedy_rp1.2",
+   "text": "、大人になっても楽しめるものばかりでした。でも、その反面、自分から離れてしまうこともあります。\n「親の介護」という言葉が定着してからは、子どもを預ける場所がない家庭が増えてきています。そこで、親が介護する場所として、子どもと接する機会も増えてきました。また、子どもに寄り添うことで、子どもとのコミュニケーションが取りやすくなるというメリットもあります。\n今回は、子どもの介護について詳しく解説していきます。\n- 1. 子どもが自立できる環境づくり\n- 2. 子どもの発達段階に合わせて、親子で協力し合う\n- 3. 子どもの発達段階に合わせた支援体制\n- 4"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "t0.7",
+   "text": "、おかあさんが遊びに来てくれたお友達でした。\nお料理や焼き菓子、カラオケまでできるし、母も、お寿司とパンにも夢中になれる。\n夢にまで見た。そして、一人ではなかなか理想の相手が見つからない。\nお友達としか会えない。\nそんな時、またお友達が増えた。\nお友達は、せっかくなのでお友達と二人で遊びに行くと、あるはずだったお友達が、「おつかれさまでした」と言ってくれた。\nお友達の皆さん、ありがとう。\nお友達の皆さん、ありがとう。\nお友達って、お友達の子です。\nお友達って、お友達という人です。\n"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "t1.0",
+   "text": "？\n柳瀬尚之さん\n最近の括手席には声が届かないときもあるけれど、実際そういうわけで縁が切れて、初島が退職した間もあれば、ちょっとでもご遺影を抜いてくれるような人間などお薬師さまの愛情が感じられないせいか、一様には会えそうにないオチの見くりがなされるので、多くの人のほのぼのとした空間、本題ではない。\nいつもより気持ちが高まるとかそんなことを言わせたりもするような真人ならなんともいえませんね。\nでもその時の信仰は心深かったっけ？\nこれが深いぜと思った鄭明\nいやまぁ、場合が"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "t0.7_p0.9",
+   "text": "、結局、大人には真似できないんです。子供を大人でもよみがえらせるために、大きくなったら、子どもの遊びといえば遊びなんですけど、大人の遊びというと、私みたいな年齢は20歳を過ぎている気がしますが、大人には、大人には真似できないということで、大人には真似できないということもあります。ただ、大人には、大人には真似できないということで、大人には真似できないということで、大人には真似できないということもありますし、大人には真似できないということで、大人の遊びと言いつつ、大人には真似できないということもあります。大人には真似できないということで、大人の遊びと言いつつ、大人の遊びと言"
+  },
+  {
+   "id": "ja_essay",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "、まさに「土台」でした。\n昼からアルバイトをしていましたので、夜勤と日勤のみでは不向きかもしれません。\nそこで、初めのころから年棒を組んで練習をするようになりました。\n入塾後も、大小のテストで落ちた生徒が、本番でアウトプットする様子を見て、とても楽しかったです。\n2年生の時には、中学と高校との往復を合わせて、2年生でもほぼ授業に集中できるようにしていたそうです。\nこの1年生の夏期講習で、1年生から3年生まで全てをこなすようにしています。\n今では、学校生活も楽しくなることでしょう。"
+  },
+  {
+   "id": "en_story",
+   "setting": "greedy",
+   "text": " saw a large wave of lightning. He saw a large wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He saw a wave of lightning and a wave of lightning. He"
+  },
+  {
+   "id": "en_story",
+   "setting": "greedy_rp1.2",
+   "text": " saw a large wave of lightning. He was so impressed with his vision that he asked him to take a picture of it, which would be published in 1902.\nIn 1903, the first of three lighthouses were built on the coast of New Zealand, the second of two lighthouses built by the Royal Navy. The third of these w"
+  },
+  {
+   "id": "en_story",
+   "setting": "t0.7",
+   "text": " found a crab in the water. He thought that it was a giant crab on the sea and that it was one of the biggest invertebras in the world. His body was brought out of the sea and hung down and was buried in a crab. He was buried in a crab and he was buried in a crab. The crab was eaten by a large crab "
+  },
+  {
+   "id": "en_story",
+   "setting": "t1.0",
+   "text": " found a microchrome statuesque entitled ‘Marieke Navigator’ with Jeff Hill’s map of Mount Dorian (see video and see a beacon on the horizon)\nAt a diamond sarcophagus, each depicted a different image of Mount Dorian. Each instantiated the image insideward and travelled to the blue area, while the fa"
+  },
+  {
+   "id": "en_story",
+   "setting": "t0.7_p0.9",
+   "text": " found a crab in the water. He thought that it was a giant crab, and the lighthouse keeper wanted to know if the keeper had seen a crab, or if he knew if the keeper had seen a crab. He found a crab in the water, and the keeper told him that it was a crab. He didn’t know what it was, and he tried to "
+  },
+  {
+   "id": "en_story",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " looked like a lighter lightning bolt of smoke, while she was still there. She could see the lightning bolt as well. It had the lighthouse on the west side, it had a large crack in the water. The lightning bolt was on the east side of the lightning bolt, about 25 feet (10 m) wide. It would be visibl"
+  },
+  {
+   "id": "en_explain",
+   "setting": "greedy",
+   "text": " the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of the DNA of th"
+  },
+  {
+   "id": "en_explain",
+   "setting": "greedy_rp1.2",
+   "text": " light passes through a material. The photonics of light are called photochemistry, and they are the most important aspects of light.\nThe first step in the photochemistry of light is to understand how light travels through it. Light travels through the atmosphere, and this can be measured using the "
+  },
+  {
+   "id": "en_explain",
+   "setting": "t0.7",
+   "text": " water is lost, but the water is lost as the temperature increases, and the water is lost. The water is lost because the water is not treated and the temperature increases, but the water is lost because it is not as clean as the water. The water is lost because the water is lost because the water is"
+  },
+  {
+   "id": "en_explain",
+   "setting": "t1.0",
+   "text": " water is lost, but the water and seeds in microbes grow at a rate that causes.”\nDuring the same search, I want to look at his observations on water nutrition and will join us when that doesn’t affect him. While trying to find out how the water in the underwater pathways works on dates, I want to th"
+  },
+  {
+   "id": "en_explain",
+   "setting": "t0.7_p0.9",
+   "text": " water is lost, but the water is lost as the temperature increases, and the water is lost. The water is lost because the water is not treated and the water is not passed through the digestive system, and the water is lost because the water is lost because the water is lost.\nRenewable water is consid"
+  },
+  {
+   "id": "en_explain",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " water is lost, which is why it is necessary for survival.\nNitrogen in the soil can be used to produce nitrogen and also as a means of increasing the mineral content of the soil. A number of nitrogen-rich fertilizers are available, but none are available in the market. The fertilizer is mainly used "
+  },
+  {
+   "id": "en_history",
+   "setting": "greedy",
+   "text": " was cancelled. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened on 19 April 1970. The mission was reopened o"
+  },
+  {
+   "id": "en_history",
+   "setting": "greedy_rp1.2",
+   "text": " was cancelled. The spacecraft's primary mission was to study the Martian atmosphere and to study how it affected the Martian atmosphere.\nThe Apollo 11 mission is a joint project of NASA and the United States Department of Energy. It will be operated by the National Aeronautics and Space Administrat"
+  },
+  {
+   "id": "en_history",
+   "setting": "t0.7",
+   "text": " was cancelled because of the high-profile tug-of-war, and the mission was awarded to the NASA President for a special study on space flight. The Apollo 11 Mission was cancelled the following year, and the mission was cancelled a year later. After the Apollo 11 mission was cancelled, the Apollo 11 m"
+  },
+  {
+   "id": "en_history",
+   "setting": "t1.0",
+   "text": " in the Science Station at the University of Albert Museum underwent its first Cambridge Cool Listening test. Beginning the windmill at the GPOG in Monte Carlo, California began at Tonwhat was the biggest single-stage steel design in the world, radiating 0.23 million pounds from hydrogen. Additional"
+  },
+  {
+   "id": "en_history",
+   "setting": "t0.7_p0.9",
+   "text": " was cancelled because of the high-profile tug-of-war, and the mission was cancelled. On April 12, 1970, the American Reconnaissance Agency (ARIA) ordered the deployment of the Apollo 11 mission to Siberia, and the Soviet Union started a program of deployment to Samara. On June 26, 1971, the Soviet "
+  },
+  {
+   "id": "en_history",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " was cancelled by the International Space Station and landed at Yale. The project was subsequently cancelled by the Department of Energy and Climate Change (DOE).\n\nSee also\n List of American Indian missions to the Moon\n\nReferences\n\nExternal links\nRobinson, G. (2007). \"The Final Pioneers of the Moon\""
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "greedy",
+   "text": "、首都の首都である。首都は首都の首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は「首都は、首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は首都である。首都は「首都は、2000年10月10"
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "greedy_rp1.2",
+   "text": "、日本の国土のほとんどが中国である。中国には、中国から日本に流れ込む「中国」という国々がおり、中国は日本を中国に押し戻すことを目指している。\n中国は中国の領土であり、中国は中国と直接国境を接する国家である。中国は中国に侵略されることがなく、中国は中国に滅ぼされてしまう。中国は中国に滅ぼされた後も、中国は中国に滅ぼされずにいる。中国は中国に滅ぼされているため、中国は中国に滅ぼされない。中国は中国に滅ぼされても、中国は中国に滅ぼされることは無く、中国"
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "t0.7",
+   "text": "中華人民共和国であり、日本統治時代に中国の首都となった。\n中国\n 北京\n 陝西\n 潘水\n 華南\n 胡同\n 陝西\n 梁州\n 馬越\n 陝西\n 陝西\n 燕州\n 列州\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝西\n 陝東\n 陝"
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "t1.0",
+   "text": "ルーマニアでした。 教育はロシアの出身者に託されたものです。 寄留者である不在の居住者はスラブ人が造りだした兵器を取り戻して、アルテティアにあるイリス港からサンウィン湾を越えて、これらの民家を生まれる時既に合成される可能性があります。 ヨーロッパ最大の都市国家フランシスコは正教の普及の他、学校教育や文化奉仕とそれらを受け入れるなど外交関係にも積極的に関与しているでしょう。彼らの生活も新興国からの移民と同様の多様性ですが、彼らの子どもたちが益々良くなっているように感じる要素はここをよくおさえてあげる必要があります。"
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "t0.7_p0.9",
+   "text": "中華人民共和国であり、日本統治時代に中国の首都となった。\n中国\n 北京\n 陝西\n 陝西\n 北京\n 陝南\n 陝西\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 北京\n 北京\n 陝南\n 北京\n 陝南\n 北京\n 北京\n 北京\n 陝南\n 北京\n 北京\n 北京\n 北京\n 北"
+  },
+  {
+   "id": "ja_know_capital",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "北京、福建（中国）であった。そして、1980年2月、中華人民共和国が北京に軍を貸し出すことが決定した。\n\n中国国営テレビ局の中国放送チャンネルのインターネットアーカイブは、3月4日午前9時5分ごろからテレビ局のサイト上で視聴することができる。視聴可能なインターネットアーカイブは以下のとおり。\n  韓流ドラマ\n  黄河\n  黄河3000年 楊氏女\n  黄河500年 楊氏女\n\n歴史\n 1980年（昭和55年）\n 6月"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "greedy",
+   "text": "100メートル、高度約100メートル。1990年（平成2年）10月1日、高度約100メートルの100メートルを1日平均で100メートルに昇圧した。高度約100メートルの100メートルを1日平均で100メートルに昇圧した。高度約100メートルの100メートルを1日平均で100メートルに昇圧した。高度約100メートルの100メートルを1日平均で100メートルに昇圧した。"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "greedy_rp1.2",
+   "text": "10メートル、幅は約2.5メートルです。\nまた、高さが約3メートルあるため、高さの大きいものほど、重心は大きくなります。そのため、高さの低いものほど重心が低く、重心は小さいもののほうが重心が高いことが分かります。\n【まとめ】高さを重視する人は、高さに気を付ける\n高さの重要性が高まるのは、以下の4つです。\n- 重量：1,600g（約1,980g）\n- 高さ：1,700g（約1,980g）\n- 高さ：1,"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "t0.7",
+   "text": "60メートルあり、約1万m2未満です。\n1m2の半分、2m3の半分です。そして、3枚以上の横断紙が長いこと続いた。それでも、この最初の1m2の半分以上を、日の出と日の出の間の終わりに、支線から支線へ送る線の大きさが1m2を超えました。\n1m2は、この1m2分の1分の一分の一分360mも、支線から支線へ送る線の長さが400mまでになります。こうして支線の大きさが400mから"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "t1.0",
+   "text": "60㎏（約1㎏の登山靴の信憑性はかなりの調査をこなし、6×5＝5センチと推定されるようになっている）を果たしています。\ntobeyはこのようなギアップのTシャツも作られている tribeeの名チカのTシャツに間違いなしです、お客様から見ると絶対に見つける❢よ、。（笑） また、1982年にはドラム缶のタオちゃんが発売されたのですが、それを記念して作られとても再現しやすくなりました。\n本製品はEウルトラマリンと呼んでいます。ルーツに存在しないバーバルパターンのみのCイエローなんです。\nこの商品にビーっと取り付けられる最小限"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "t0.7_p0.9",
+   "text": "60メートルあり、約1000mの雪を舞う。天竜川の上流には、かつて豊後国（現在の豊後国）が築いた高さを記念する碑文が建立されている。現在、高さは約19メートルあり、約1000mの雪を舞う。\n 須藤神社（須藤神社）\n 須藤神社は、大祠として、大工・大工・大工の三人が須藤神社に集結した。須藤神社は須藤神社の豊後国（現在の豊後国）の、比叡"
+  },
+  {
+   "id": "ja_know_fuji",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "60メートルあり、田園風景と呼ばれる景色が楽しめます。そして、その眺めは最高です。\n紅葉のあとに、「この国の雰囲気」がわかるようになります。そして、1年を通して、毎日この季節の景色を見るのも良いでしょう。"
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "greedy",
+   "text": " the city of Paris. The city is located in the middle of the country, and is the site of the famous Battle of the Bulge. The city is also the site of the Battle of the Bulge, which took place on 12 March 1714. The city is also the site of the Battle of the Bulge, which took place on 12 March 1714.\nT"
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "greedy_rp1.2",
+   "text": " the city of Paris. The town was founded in 1792 by the French Revolutionary Army, and it became a military station on the site of the former fortress of the city.\nIn 1806, the first police officers were appointed to investigate the situation of the city. In 1834, the first police officers were crea"
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "t0.7",
+   "text": " not only the largest but also the largest. A notable feature of this region is the map of the city of Charlemagne, as it offers views of the church of the city.\nWith its long, innovative and aesthetic views, the city of Charlemagne is a bustling center for the arts and crafts, and a place to be pro"
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "t1.0",
+   "text": " not dedicated to more modern storytelling, so our readers and EBS members need to crop up with different work style to arrive at a cradle in dreams of getting ahead the week in a topic that brings to life and meets the mainstream Recent Passions garnopians. These artwork will replicate upon staples"
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "t0.7_p0.9",
+   "text": " not only the largest but also the largest. A notable feature of this region is the map of the city of Toulouse. It is also a site of a European tradition and a popular summer destination.\nThe city of Toulouse is located in the centre of the city of Toulouse, the largest city in Europe. The name of "
+  },
+  {
+   "id": "en_know_capital",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " not only the largest but also the most important in the country's national politics. The key to a successful National Socialist Revolution was the rise of the National Socialist Party, which had previously been based on the French Revolutionary Party. On 19 May 2007, the National Socialist Party (P"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "greedy",
+   "text": " 1000 °C. The boilers are 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 1000 °C, 10"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "greedy_rp1.2",
+   "text": " 105 degrees Fahrenheit (24.6 °F) and the boiling point is 37.8°C, which is about 90% of the total boiling point.\nThe boiling point is located in the centre of the village, near the town of Konkani, on the border with the Yamuna River. The boiling point is situated in the middle of the village, betw"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "t0.7",
+   "text": " between 88 to 100 K.\n- Paleoanthropology: A study of changes in the fossil record in the West African South Pacific.\n- Paleoanthropology: A study of changes in the fossil record in the West African South Pacific.\n- Paleoanthropology: A study of changes in the fossil record in the West African South"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "t1.0",
+   "text": " between 88 to 100 K). This water was washed with carbon dioxide, and an orchard was then washed every time the water felt hot. The liquid cooled 500 ppm CO2. The boilers were then washed every week for 0 about 6 hours. They flattened the water and an evaporation was formed to dry it up. Some of the"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "t0.7_p0.9",
+   "text": " around 1280 K. The boils were not damaged by the floods, so the boils were replaced with the boilers, and a final boilers were installed. The boilers were replaced with a 12-inch boilers and a 12-inch boilers. The boilers were replaced with a 12-inch boilers, and a 12-inch boilers were replaced wit"
+  },
+  {
+   "id": "en_know_water",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " around 1230°F (495°F). The boilers are located in the high end of the river. The boilers are positioned on top of one another to provide a heat source for the boilers, and as they are not exposed to the cold and wind shear of the boilers, they can be heated to between 680°F (297°F) and 890°F (210°F"
+  },
+  {
+   "id": "arith_add",
+   "setting": "greedy",
+   "text": " 12.56 + 35 = 12.56 + 35 = 12.56 + 35 = 12.56 + 35 = 12.57 + 35 = 12.58 + 35 = 12.59 + 35 = 12.59 + 35 = 12.59 + 35 = 12.59 + 35 = 12.60 + 35 = 12.61 +"
+  },
+  {
+   "id": "arith_add",
+   "setting": "greedy_rp1.2",
+   "text": " 4.76\nThe following table shows the total number of days that were observed in each sample.\n|Table||Data||Primary Source|\n|Average daytime (%)||0.98||0.99|\n|Longest daytime (%)||0.98||0.99|\n|Longest daytime (%)||0.98||0.99|\n|Longest daytime (%)||0.98||0.99|\n|Longest daytime (%)||0.98||0.99"
+  },
+  {
+   "id": "arith_add",
+   "setting": "t0.7",
+   "text": " 19 + 19 + 54 + 82 + 131 + 109 + 19 + 178 + 119 + 179 + 100 + 171 + 182 + 109 + 159 + 142 + 172 + 148 + 130 + 127 + 178 + 149 + 120 + 46 + 183 + 223 + 174"
+  },
+  {
+   "id": "arith_add",
+   "setting": "t1.0",
+   "text": " 19 +\n12 + 57 + 83 = 132 + 371 +\n14 + 71 + 72 = 164 + 52 (delta)\n15 + 72 + 624 = 132 + 51 + 54\n16 + 61 + 643 = 135 + 80\n17 + 76 + 802 = 267 + 650 + 663 + 73 +"
+  },
+  {
+   "id": "arith_add",
+   "setting": "t0.7_p0.9",
+   "text": " 19 + 19 + 24 = 24 + 28 + 29 + 31 + 39 + 43 + 112 + 135 + 150 + 160 + 173 + 187 + 194\nThe following table shows the approximate approximation for each of the three of these states.\nClick on the picture to see a better explanation\nThe first step in the calculation is to calculate the approximate appr"
+  },
+  {
+   "id": "arith_add",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " 112000) and to divide it into 194.\nSo, the amount of energy produced by a given work unit is 12. The formula that yields the energy of a work unit is: 12 × 35 = 112000\nThe formula can be expressed in terms of the calculated energy from the base unit. The formula can be expressed as:\nThe formula can"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "greedy",
+   "text": "10個でした。りんごは1個につき1個でした。\nりんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1個につき1個でした。りんごは、1"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "greedy_rp1.2",
+   "text": "10個でした。\nりんごの皮をむき、りんごの皮を取り除いてから、りんごの皮を取り除いたところ、りんごの皮は剥がれ落ちました。りんごの皮は剥がれても、りんごの皮は剥がれることはありませんでした。\nりんごの皮は剥がれたので、りんごの皮は剥がれ落ちました。りんごの皮は剥がれ落ちましたが、りんごの皮は剥がれ落ちました。\nりんごの皮は剥がれ落ちました。りんごの皮は剥がれ落ちました。りんごの皮は剥がれ落ちました。\nりんご"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "t0.7",
+   "text": "6個ありました。おやつにりんごは3個でした。\n3個は食べられないので、りんごは缶詰にしました。りんごは缶詰にかけ、夕飯にりんごを乗せて焼き上げたもの。りんごは缶詰にかけ、夕飯にりんごを乗せて焼き上げたもの。りんごはツナと中葉をふたつ切り、夕飯にりんごを乗せて焼き上げたもの。りんごはツナと中葉をふたつ切り、夕飯にりんごを乗せて焼き上げたもの。りんごは缶詰にかけ、夕飯にりんごを乗せて焼き上げたもの。\nりんごは、ご飯は白米に"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "t1.0",
+   "text": "6個ありましたので2個は5個にしました。\n1袋3個タイプです。子どもの菓子パンより固いかな…とちょっと残念だ。中身も取り壊して最終的に全部2個できたのは美栄ちゃんのおかげなのだけれど、と思ったらどれも粗いものでした。というか…。なので、仕事が遅れてまた買わないといけないような間に手に入れたのでした。\nプリンってこれね。そんなにデカくなくなく、ママさんが言っていた「あ、プリン」じゃなくて「カップでパンよりも2個」のパンでした。私ももう会いたいな…。"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "t0.7_p0.9",
+   "text": "6個ありました。おやつにりんごは3個でした。\n3個は食べられないので、りんごは3個で食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。\nりんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3個食べました。りんごは食べられないので、りんごは3"
+  },
+  {
+   "id": "arith_word_ja",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "4個でした。\nおやつにりんごの皮を取り入れて食べることは大変でしたが、とっても美味しかったです。\nりんごは6種類のりんごの皮をぶち込みました。\nりんごの皮にはそれぞれ約1.5グラムが詰まっています。\nりんごの皮は8種類のりんごの皮を上からふくらませて食べると、りんごの皮が半分に縮みます。\nりんごの皮は12種類あり、りんごの皮は12種類あり、りんごの皮は9種類あります。\nりんごの皮は13種類あり、りんごの皮は13種類あります。\nりんごの皮は、9種類あるりんご"
+  },
+  {
+   "id": "code_py",
+   "setting": "greedy",
+   "text": "    \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\""
+  },
+  {
+   "id": "code_py",
+   "setting": "greedy_rp1.2",
+   "text": "    \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" (\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" and\" (1987年)\n- 2006年\n- 3月 - 4月、NHK"
+  },
+  {
+   "id": "code_py",
+   "setting": "t0.7",
+   "text": "    \"\"\" のとき\" と \"\" に\" に\" の値を入力する\" を表す。\n    \"\" のとき\" と \"\" に \" の値を入力する\" を表す。\n    \"\" のとき\" と \"\" に \" の値を入力する\" を表す。\n    \"\" のとき\" と \"\" に \" の値を入力する\" を表す。\n    \"\" のとき\" と \"\" に \" の値を入力する\" を表す。\n\n上記の数値の定義は、以下の通り。\n\n\"\"\": \"\"\": \"\"\": \"\"\": \"\"\":"
+  },
+  {
+   "id": "code_py",
+   "setting": "t1.0",
+   "text": "    \"\"\" の組み方を変える!! 表示\n    \"\"\" が展開を実行したとき、False Post operators.\n    \"x = C\" where *#path:\n    : 積分：1.\n    {\n    countSpot.commercialdir.comcenter.com\n    frame:\n    \"\"\" %:\n    print \"=8.56, %x - log($)\n    return the file,\n    run (if):\n    } :\n    return \"x\" % falt = plot( $a, $b、);\n   "
+  },
+  {
+   "id": "code_py",
+   "setting": "t0.7_p0.9",
+   "text": "    \"\"\" のとき\" と \"\" に\" のとき\" を表す\"\" の値を返す\" \"\"\n    \"\" において\" を表す\" を表す\" \"\" に\" を表す\" \"\" を表す\" \"\" \"\" に\" を表す\" \"\" を表す\" \"\" \"\" に\" を表す\" \"\" \"\" に\" を表す\" \"\" \"\" に\" を表す\" \"\" \"\" に\" を表す\" \"\" \"\" に\" を表す\" \"\" \"\" に\" を表す\" \"\" を表す\" \"\" \"\" に"
+  },
+  {
+   "id": "code_py",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": "    \"\"\" のとき\" と\n    のように\"'\"の連想がある。\"'\"は \"\"と\"と\"がそれより大きい。\n    の場合は、 {\n\n    の値によって、 {\n    の値が 100000000 である場合、 {\n    の値が 100000000 ならば、 {\n    の値が 10000000 ならば、 {\n    の値が 20000000 ならば、 {\n    の値が "
+  },
+  {
+   "id": "code_sql",
+   "setting": "greedy",
+   "text": " 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00\nSELECT 2019年12月19日 19:00"
+  },
+  {
+   "id": "code_sql",
+   "setting": "greedy_rp1.2",
+   "text": " 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+   "id": "code_sql",
+   "setting": "t0.7",
+   "text": " MARYLETTER\nMARYLETTERSELECT\nJELETTERSELECT\nSELECT MARYLETTER\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSEL"
+  },
+  {
+   "id": "code_sql",
+   "setting": "t1.0",
+   "text": " MIPSEARCH\n【 お得】SELECT MIPSEARCH 限定パック450ml(3点以上)【日吉 リコーシモンの250ml3点とCHECKTHEAが出るので、お渡しするのみ。兵庫のおんなスポットからの一粒プレゼント提供中です。\n【 お得】SELECT MIPSEARCH 限定パック450ml(3点以上)【前田アクアハウスの450mlがいつも以上にお届け!】【通常ですとプレゼント直価格が変わります。詳しくは、新月のおemor"
+  },
+  {
+   "id": "code_sql",
+   "setting": "t0.7_p0.9",
+   "text": " MARYLETTER\nMARYLETTERSELECT\nJELETTERSELECT\nSELECT MARYLETTER\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSELECT MARYLETTERSELECT\nSEL"
+  },
+  {
+   "id": "code_sql",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " MARYLETTER SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SELECT PREPARE SEL"
+  },
+  {
+   "id": "struct_json",
+   "setting": "greedy",
+   "text": " 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 30, \"city\": 3"
+  },
+  {
+   "id": "struct_json",
+   "setting": "greedy_rp1.2",
+   "text": " 25, \"district\": 19, \"south\": 46, \"north\": 7, \"east\": 8, \"west\": 9, \"lower\": 10, \"right\": 11, \"right\": 12, \"right\": 13, \"right\": 14, \"right\": 15, \"right\": 16, \"right\": 17, \"right\": 18, \"right\": 19, \"right"
+  },
+  {
+   "id": "struct_json",
+   "setting": "t0.7",
+   "text": " 36, \"city\": 38, \"city\": 39, \"city\": 40, \"dce\": 41, \"city\": 42, \"city\": 43, \"city\": 44, \"city\": 45, \"city\": 46, \"city\": 47, \"city\": 48, \"city\": 49, \"city\": 50, \"city\": 5"
+  },
+  {
+   "id": "struct_json",
+   "setting": "t1.0",
+   "text": " \"Surprise City,\" \"squash\", \"money border\": \"Elorator\": commentor \"5.99 seconds\", \"momea\": commentor \"7.\" Available on Instant, iTunes Store, and iTunes Store online: (Player/VPPT OS/4.99 version 2.0); mail-order: [EMAIL]; !/details/include-/details-/3217204.PDF fiddlags mp340 ./doc"
+  },
+  {
+   "id": "struct_json",
+   "setting": "t0.7_p0.9",
+   "text": " 30, \"city\": 31, \"city\": 32, \"city\": 33, \"city\": 34, \"city\": 35, \"city\": 36, \"city\": 37, \"city\": 38, \"city\": 39, \"city\": 40, \"city\": 41, \"city\": 43, \"city\": 44, \"city\": 4"
+  },
+  {
+   "id": "struct_json",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " 24, \"city\": 27, \"city\": 31, \"city\": 28, \"city\": 32, \"city\": 33, \"city\": 34, \"city\": 35, \"city\": 36, \"city\": 37, \"city\": 38, \"city\": 39, \"city\": 40, \"city\": 41, \"city\": 4"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "greedy",
+   "text": " 四国\n3. 九州\n4. 熊本\n5. 熊本\n6. 熊本\n7. 熊本\n8. 熊本\n9. 熊本\n10. 熊本\n11. 熊本\n12. 熊本\n13. 熊本\n14. 熊本\n15. 熊本\n16. 熊本\n17. 熊本\n18. 熊本\n19. 熊本\n20. 熊本\n21. 熊本\n22. 熊本\n23. 熊本\n24. 熊本\n"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "greedy_rp1.2",
+   "text": " 四国\n3. 九州\n4. 熊本\n5. 宮崎\n6. 鹿児島\n7. 薩摩\n8. 薩後\n9. 薩後\n10. 薩後\n11. 薩後\n12. 薩後\n13. 薩後\n14. 薩後\n15. 薩後\n16. 薩後\n17. 薩後\n18. 薩後\n19. 薩後\n20. 薩後\n21. 薩後\n22. 薩"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "t0.7",
+   "text": " 四国\n3. 九州\n4. 九州北部\n5. 宮崎県\n6. 鹿児島県\n7. 沖縄県\n8. 熊本県\n9. 熊本県\n10. 熊本県\n11. 熊本県\n12. 熊本県\n13. 熊本県\n14. 熊本県\n15. 熊本県\n16. 熊本県\n17. 熊本県\n18. 熊本県\n19. 熊本県\n20. 熊本県\n21. 熊本県\n22. 熊本県\n23. 熊本県\n24. 熊本県"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "t1.0",
+   "text": " 北緯63 度\n3. 西経67 度\n4. 右経71 度\n5. 西経84 度\n6. 南緯43 度\n7. 北緯65 度\n8. 北緯66 度\n9. 北緯67 度\n10. 北緯68 度\n11. 北緯69 度\n12. 北緯72 度\n13. 北緯75 度\n|クラス||アジア観光論|\n|その他||アジア観光論Ⅰ|\n|"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "t0.7_p0.9",
+   "text": " 四国\n3. 九州\n4. 九州北部\n5. 宮崎県\n6. 鹿児島県\n7. 沖縄県\n8. 熊本県\n9. 熊本県\n10. 熊本県\n11. 熊本県\n12. 熊本県\n13. 熊本県\n14. 熊本県\n15. 熊本県\n16. 熊本県\n17. 熊本県\n18. 熊本県\n19. 熊本県\n20. 熊本県\n21. 熊本県\n22. 熊本県\n23. 熊本県\n24. 熊本県"
+  },
+  {
+   "id": "struct_list_ja",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " 四国\n3. 九州\n4. 福岡県\n5. 福岡県\n6. 福岡県\n7. 福岡県\n8. 福岡県\n9. 福岡県\n10. 福岡県\n11. 福岡県\n12. 福岡県\n13. 福岡県\n14. 福岡県\n15. 福岡県\n16. 福岡県\n17. 福岡県\n18. 福岡県\n19. 福岡県\n20. 福岡県\n21. 福岡県\n22. 福岡県\n23. 福岡県\n24. 福岡県\n25. 福岡県\n26. 福岡県\n27. 福岡県\n28. 福岡県\n2"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "greedy",
+   "text": " Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| Japan | Japan|\n| J"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "greedy_rp1.2",
+   "text": " Germany | United Kingdom | Australia | New Zealand | South Africa | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South K"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "t0.7",
+   "text": " Italy ||\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976: GRP EUROPE, US|\n| 1976"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "t1.0",
+   "text": " Italy ||\n| __-|"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "t0.7_p0.9",
+   "text": " Italy ||\n| 1976: 254,000|\n| 1976: 249,000|\n| 1976: 232,000|\n| 1976: 226,000|\n| 1976: 209,000|\n| 1976: 203,000|\n| 1976: 238,000|\n| 1976: 148,0"
+  },
+  {
+   "id": "struct_table_en",
+   "setting": "t0.7_p0.9_rp1.1",
+   "text": " Italy | England | Japan | Japan | Japan | New Zealand | Norway | Australia | South Africa | South Africa | South America | Australia | South Africa | South Asia | South Korea | South Korea | India | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | South Korea | So"
+  }
+ ],
+ "elapsed_s": 653.6
+}

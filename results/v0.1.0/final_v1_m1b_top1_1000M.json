@@ -1,0 +1,48 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "step": 7630,
+ "tokens": 1000079360,
+ "manifest": "final_v1",
+ "device": "cuda",
+ "sources": {
+  "fineweb2_ja": {
+   "loss": 3.7358,
+   "bpb": 0.9907,
+   "bpc": 2.8105,
+   "chars_per_token": 1.918,
+   "windows": 48
+  },
+  "wiki_ja": {
+   "loss": 3.0229,
+   "bpb": 0.9541,
+   "bpc": 2.5946,
+   "chars_per_token": 1.681,
+   "windows": 48
+  },
+  "fineweb_edu": {
+   "loss": 3.1016,
+   "bpb": 1.121,
+   "bpc": 1.1019,
+   "chars_per_token": 4.061,
+   "windows": 48
+  },
+  "wiki_en": {
+   "loss": 2.6284,
+   "bpb": 1.0575,
+   "bpc": 1.0909,
+   "chars_per_token": 3.476,
+   "windows": 36
+  },
+  "fineweb2_ja_test": {
+   "loss": 3.6054,
+   "bpb": 0.9649,
+   "bpc": 2.6378,
+   "chars_per_token": 1.972,
+   "windows": 48
+  }
+ },
+ "mean_loss": 3.2188,
+ "ja_bpc_mean": 2.681,
+ "en_bpc_mean": 1.0964
+}

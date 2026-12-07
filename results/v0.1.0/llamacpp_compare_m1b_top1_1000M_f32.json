@@ -1,0 +1,123 @@
+{
+ "gguf": "workdir/gguf/m1b_top1_1000M_f32.gguf",
+ "size_gb": 4.227,
+ "ref": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "prompts": [
+  {
+   "id": "ja_story",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.0001
+  },
+  {
+   "id": "ja_explain",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00092
+  },
+  {
+   "id": "ja_news",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00087
+  },
+  {
+   "id": "ja_essay",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00113
+  },
+  {
+   "id": "en_story",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00026
+  },
+  {
+   "id": "en_explain",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00024
+  },
+  {
+   "id": "en_history",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00132
+  },
+  {
+   "id": "ja_know_capital",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00036
+  },
+  {
+   "id": "ja_know_fuji",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00018
+  },
+  {
+   "id": "en_know_capital",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00012
+  },
+  {
+   "id": "en_know_water",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00031
+  },
+  {
+   "id": "arith_add",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.0003
+  },
+  {
+   "id": "arith_word_ja",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00017
+  },
+  {
+   "id": "code_py",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00014
+  },
+  {
+   "id": "code_sql",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00028
+  },
+  {
+   "id": "struct_json",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.0002
+  },
+  {
+   "id": "struct_list_ja",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00038
+  },
+  {
+   "id": "struct_table_en",
+   "greedy_match_len": 32,
+   "n_new": 32,
+   "max_prob_diff": 0.00027
+  }
+ ],
+ "tokenize_exact_match": 0.016,
+ "tokenize_docs": 64,
+ "top1_agree": 1.0,
+ "max_abs_prob_diff_top10": 0.00132,
+ "kl_top10_mean": 9.8e-05,
+ "greedy_full_match": 1.0,
+ "greedy_match_len_mean": 32.0,
+ "server_peak_wset_gb": 4.309
+}

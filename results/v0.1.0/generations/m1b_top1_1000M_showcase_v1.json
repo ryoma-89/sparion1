@@ -1,0 +1,344 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "step": 7630,
+ "tokens": 1000079360,
+ "prompts_version": "showcase_v1",
+ "settings": [
+  {
+   "name": "greedy",
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "seed": 0
+  },
+  {
+   "name": "sample_t0.7",
+   "temperature": 0.7,
+   "top_p": 0.9,
+   "seed": 1234
+  }
+ ],
+ "max_new": 96,
+ "device": "cuda",
+ "outputs": [
+  {
+   "id": "ja_logic_syllogism",
+   "cat": "logic",
+   "prompt": "すべての鳥には羽がある。ペンギンは鳥である。したがって、ペンギンには",
+   "greedy": "羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは羽がない。ペンギンは",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.9355,
+    "distinct1": 0.0625,
+    "distinct2": 0.0632,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "羽がない。鳥類が羽がある可能性もある。また、鳥類が羽がない可能性もある。\n\n鳥類が羽がない場合、その羽を羽にするのは困難である。たとえば、この羽は羽がないことで羽が羽を羽にする可能性がある。羽がない羽は羽がないため羽がない可能性がある。羽がない羽は羽がない可能性がある。羽がない羽は羽がないため羽がない可能性がある。\n\nまた、鳥類が羽がない羽ならば",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.3011,
+    "distinct1": 0.2604,
+    "distinct2": 0.4842,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_logic_order",
+   "cat": "logic",
+   "prompt": "太郎は花子より背が高い。花子は次郎より背が高い。3人の中で一番背が高いのは",
+   "greedy": "、1人だけである。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。3人とも背が低い。",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.8817,
+    "distinct1": 0.1042,
+    "distinct2": 0.1158,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "、実は2人目の男。だが、この2人はそれぞれ3人目の男。この男、実は役人、つまり、3人目の男。そして、この2人は男ではなく、4人目の男。そして、この4人は男である。 3人目の男、しかも、6人目の男。 6人目の男、しかも、5人目の男。 3人目の男、つまり、7人目の男。 3人目の",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.2688,
+    "distinct1": 0.2396,
+    "distinct2": 0.4737,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_logic_syllogism",
+   "cat": "logic",
+   "prompt": "All mammals breathe air. A whale is a mammal. Therefore, a whale",
+   "greedy": " is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale is a mammal. The whale",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.914,
+    "distinct1": 0.0833,
+    "distinct2": 0.0842,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " breathes air, but not air. The same animal is a whale. The same animal is a whale. Therefore, the same animal is a whale.",
+   "sample_t0.7_metrics": {
+    "n": 34,
+    "rep4": 0.3226,
+    "distinct1": 0.4706,
+    "distinct2": 0.5758,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_logic_order",
+   "cat": "logic",
+   "prompt": "Tom is older than Anna. Anna is older than Ben. The youngest of the three is",
+   "greedy": " Anna. Anna is older than Ben. Anna is older than Ben. The youngest of the three is Anna. Anna is older than Ben. The youngest of the three is Anna. Anna is older than Ben. The youngest of the three is Anna. Anna is older than Ben. The youngest of the three is Anna. Anna is older than Ben. The youngest of the three is Anna. Anna is older than Ben. The youngest of the three is",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.8172,
+    "distinct1": 0.125,
+    "distinct2": 0.1579,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " Beth. She was born in 1959 and had a long history with her father. She was a former mining engineer and worked at the Tehreek Boys' Club of Aix-en-Provence, later known as the Tehreek Boys' Club of Aix-en-Provence. She was also a mining engineer and worked as a mining engineer. She worked at the Tehreek Boys' Club of Aix-en-",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.2796,
+    "distinct1": 0.4583,
+    "distinct2": 0.5895,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_know_history",
+   "cat": "knowledge",
+   "prompt": "江戸幕府を開いたのは",
+   "greedy": "、1919年（大正8年）12月1日、東京大空襲で被災した東京大空襲で、東京大空襲は1920年（大正9年）12月1日、東京大空襲は1921年（大正10年）12月1日、東京大空襲は1922年（大正11年）12月1日、東京大空襲は19",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.4086,
+    "distinct1": 0.1979,
+    "distinct2": 0.3789,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "1971年（昭和46年）のことだった。1972年（昭和47年）には、東京都世田谷区の松濤小学校に避難していた小山文夫らが、同小学校に避難していた宮城中学校を、宮城県仙台市の宮城県立仙台高等学校に避難していた。小山家は、1973年（昭和48年）に、宮城県仙台市立北山中学校を、同中学校に避難していた小森一夫・三",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.0323,
+    "distinct1": 0.5,
+    "distinct2": 0.7474,
+    "loop": false,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_know_science",
+   "cat": "knowledge",
+   "prompt": "水は酸素と",
+   "greedy": "酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、酸素と酸素を運ぶため、",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.9247,
+    "distinct1": 0.0625,
+    "distinct2": 0.0737,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": "アルカリ性の薬剤を使用しています。  安全安心な製品ですので、安心してご利用いただけます。 様々な用途にご利用いただけます。 ＜成分＞アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・アルカリ性・",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.6237,
+    "distinct1": 0.2812,
+    "distinct2": 0.3263,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_know_science",
+   "cat": "knowledge",
+   "prompt": "The largest planet in the solar system is",
+   "greedy": " the Sun. The Sun is the largest planet in the solar system, and the Sun is the largest in the solar system. The Sun is the largest in the solar system, and the Sun is the largest in the solar system. The Sun is the largest in the solar system, and the Sun is the largest in the solar system. The Sun is the largest in the solar system, and the Sun is the largest in the solar system. The Sun is the largest in the solar",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.7634,
+    "distinct1": 0.125,
+    "distinct2": 0.1789,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " called the HiO2. The HiO2 is about 166 million kilometers (155 million miles) away and 75 million kilometers (42 million miles) away. The HiO2 is about 150 million kilometers (100 million miles) away. The HiO2 is about 120 million kilometers (24 million miles) away, and the HiO2 is",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.3118,
+    "distinct1": 0.2708,
+    "distinct2": 0.4737,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_know_author",
+   "cat": "knowledge",
+   "prompt": "Romeo and Juliet was written by",
+   "greedy": " the same author. The book was published in 1992. The book was published in 2000 by the same author. The book was published in 2001 by the same author. The book was published in 2002 by the same author. The book was published in 2003 by the same author. The book was published in 2004 by the same author. The book was published in ",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.5914,
+    "distinct1": 0.1771,
+    "distinct2": 0.2842,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " Paula Cuenca, who had originally been working for her mother, and that she had been working for her husband. Cuenca also wrote her own memoirs. When Cuenca was working for the University of Oxford, she was working for the University of Oxford and she began to write about her experiences. After the University of Oxford was founded, Cuenca and Juliet had a short but important relationship, and they had a love for",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.0968,
+    "distinct1": 0.4896,
+    "distinct2": 0.7474,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "ja_completion_daily",
+   "cat": "ja_completion",
+   "prompt": "朝起きてカーテンを開けると、外は一面の雪だった。",
+   "greedy": "そして、その雪は、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、雪の結晶が、",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.8925,
+    "distinct1": 0.0833,
+    "distinct2": 0.1053,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、 雪は、",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.957,
+    "distinct1": 0.0417,
+    "distinct2": 0.0421,
+    "loop": true,
+    "lang": "ja",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "en_completion_daily",
+   "cat": "en_completion",
+   "prompt": "When I opened the door this morning, I found",
+   "greedy": " the first of the three children, who had been in the house for a month. I had been in the house for a month, and I had been in the house for a month. I had been in the house for a month, and I had been in the house for a month. I had been in the house for a month, and I had been in the house for a month. I had been in the house for a month, and I had been in the",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.7527,
+    "distinct1": 0.1771,
+    "distinct2": 0.2211,
+    "loop": true,
+    "lang": "en",
+    "lang_mix": 0.0
+   },
+   "sample_t0.7": " myself wrapped in a brown, light brown or pinkish skin. I immediately started to think about this. It was a fancy white skin, and I had the possibility to come across myself. I remembered that I was having a lot of trouble with the Face Factory, and I had to wait until the Face Factory was ready. I took my hands off of the Face Factory, and I was very impressed",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.086,
+    "distinct1": 0.5938,
+    "distinct2": 0.8,
+    "loop": false,
+    "lang": "en",
+    "lang_mix": 0.0
+   }
+  },
+  {
+   "id": "code_py_max",
+   "cat": "code",
+   "prompt": "def find_max(numbers):\n    \"\"\"Return the largest number in the list.\"\"\"\n",
+   "greedy": "    \"\"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Return the largest number in the list\"\"\n    \"\"Ret",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.828,
+    "distinct1": 0.1146,
+    "distinct2": 0.1474,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": "    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return the largest number in the list.\"\"\"\n    \"\"\"Return",
+   "sample_t0.7_metrics": {
+    "n": 96,
+    "rep4": 0.8387,
+    "distinct1": 0.125,
+    "distinct2": 0.1579,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   }
+  },
+  {
+   "id": "code_py_reverse",
+   "cat": "code",
+   "prompt": "# 文字列を逆順にする関数\ndef reverse_string(s):\n",
+   "greedy": "def 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef 変数\ndef",
+   "greedy_metrics": {
+    "n": 96,
+    "rep4": 0.9462,
+    "distinct1": 0.0521,
+    "distinct2": 0.0526,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   },
+   "sample_t0.7": "print(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\nprint(\"\");\n",
+   "sample_t0.7_metrics": {
+    "n": 80,
+    "rep4": 0.9351,
+    "distinct1": 0.0625,
+    "distinct2": 0.0633,
+    "loop": true,
+    "lang": null,
+    "lang_mix": null
+   }
+  }
+ ],
+ "elapsed_s": 45.54979991912842,
+ "repetition_summary": {
+  "greedy": {
+   "rep4": 0.8047,
+   "distinct2": 0.1553,
+   "loop_rate": 0.8333,
+   "n": 12,
+   "lang_mix_ja": 0.0,
+   "lang_mix_en": 0.0
+  },
+  "sample_t0.7": {
+   "rep4": 0.4211,
+   "distinct2": 0.4568,
+   "loop_rate": 0.3333,
+   "n": 12,
+   "lang_mix_ja": 0.0,
+   "lang_mix_en": 0.0
+  }
+ }
+}

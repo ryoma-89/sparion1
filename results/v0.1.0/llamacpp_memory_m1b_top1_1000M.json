@@ -1,0 +1,65 @@
+{
+ "f32": {
+  "peak_wset_gb": 4.182,
+  "private_gb": 0.125,
+  "prompt_tps": 1069.8,
+  "gen_tps": 70.8,
+  "repack_lines": []
+ },
+ "f16": {
+  "peak_wset_gb": 2.135,
+  "private_gb": 0.121,
+  "prompt_tps": 1360.0,
+  "gen_tps": 121.2,
+  "repack_lines": []
+ },
+ "Q8_0": {
+  "peak_wset_gb": 1.176,
+  "private_gb": 0.119,
+  "prompt_tps": 1280.5,
+  "gen_tps": 188.2,
+  "repack_lines": []
+ },
+ "Q8_0+no-repack": {
+  "peak_wset_gb": 1.177,
+  "private_gb": 0.119,
+  "prompt_tps": 1286.9,
+  "gen_tps": 186.9,
+  "repack_lines": []
+ },
+ "Q6_K": {
+  "peak_wset_gb": 0.934,
+  "private_gb": 0.124,
+  "prompt_tps": 1680.7,
+  "gen_tps": 213.7,
+  "repack_lines": []
+ },
+ "Q5_K_M": {
+  "peak_wset_gb": 0.823,
+  "private_gb": 0.124,
+  "prompt_tps": 1776.2,
+  "gen_tps": 229.0,
+  "repack_lines": []
+ },
+ "Q5_K_M+no-repack": {
+  "peak_wset_gb": 0.823,
+  "private_gb": 0.124,
+  "prompt_tps": 1766.2,
+  "gen_tps": 226.0,
+  "repack_lines": []
+ },
+ "Q4_K_M": {
+  "peak_wset_gb": 1.218,
+  "private_gb": 0.607,
+  "prompt_tps": 1693.3,
+  "gen_tps": 223.3,
+  "repack_lines": []
+ },
+ "Q4_K_M+no-repack": {
+  "peak_wset_gb": 0.728,
+  "private_gb": 0.124,
+  "prompt_tps": 1785.8,
+  "gen_tps": 241.1,
+  "repack_lines": []
+ }
+}

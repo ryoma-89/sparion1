@@ -1,0 +1,36 @@
+{
+ "ckpt": "workdir/ckpt/m1b_top1_ckpt_1000M_f32.safetensors",
+ "tag": "m1b_top1",
+ "tokens": 1000079360,
+ "n": 3,
+ "sources": {
+  "fineweb2_ja": {
+   "positions": 1802,
+   "emp_copy_rate": 0.6415,
+   "model_copy_prob": 0.5715,
+   "overcopy": 0.891,
+   "mean_p_actual_all": 0.2484
+  },
+  "wiki_ja": {
+   "positions": 2677,
+   "emp_copy_rate": 0.5256,
+   "model_copy_prob": 0.5178,
+   "overcopy": 0.985,
+   "mean_p_actual_all": 0.3164
+  },
+  "fineweb_edu": {
+   "positions": 1040,
+   "emp_copy_rate": 0.4452,
+   "model_copy_prob": 0.4224,
+   "overcopy": 0.949,
+   "mean_p_actual_all": 0.2467
+  },
+  "wiki_en": {
+   "positions": 2118,
+   "emp_copy_rate": 0.5529,
+   "model_copy_prob": 0.5435,
+   "overcopy": 0.983,
+   "mean_p_actual_all": 0.3529
+  }
+ }
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+workdir/
+llama.cpp/
+*.pt
+*.safetensors
+*.gguf
+*.bin
+experiments/results/*
+!experiments/results/.gitkeep

@@ -78,5 +78,5 @@ tests/         単体テスト（CPU で実行可）
 ```
 
 ## ライセンス
-**未確定です（公開前に決定）。** 候補と検討事項は [ライセンスとデータの帰属](docs/ja/licensing.md) を参照してください。
-学習データの帰属表示（FineWeb-Edu, FineWeb-2, Wikipedia）もそちらに記載しています。
+ソースコード・モデルの重み・トークナイザーは **Apache License 2.0** で公開します（[LICENSE](LICENSE)）。
+学習データにはそれぞれのライセンス（FineWeb-Edu / FineWeb-2 は ODC-By 1.0、Wikipedia は CC BY-SA と GFDL）があります。帰属表示と注意事項は [NOTICE](NOTICE) と [ライセンスとデータの帰属](docs/ja/licensing.md) を参照してください。

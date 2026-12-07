@@ -1,6 +1,7 @@
-# Licensing and data attribution (v0.1.0, draft)
+# Licensing and data attribution (v0.1.0)
 
-> **The licenses of this repository and model are not decided yet.** This is pre-release material, not legal advice.
+> **Decided (2026-12-08): source code, model weights and tokenizer are released under the Apache License 2.0** ([LICENSE](../../LICENSE)).
+> Training-data attribution is given in [NOTICE](../../NOTICE) and below. This page is not legal advice.
 
 ## Training data (checked against the dataset cards on 2026-12-08)
 | Data | Source | License (as declared in the card) | Main conditions |
@@ -34,7 +35,7 @@ No third-party source code is vendored in this repository (used as dependencies)
 - The RoPE row permutation in `inference/export_gguf.py` independently implements the same computation as the permute in llama.cpp's `convert_hf_to_gguf.py` (not copied code).
 - The self-reinforcement measurement is our own implementation inspired by Xu et al. (2022), "Learning to Break the Loop".
 
-## License candidates
+## License candidates considered before the decision
 ### Source code
 | Candidate | Pros | Cons |
 |---|---|---|
@@ -48,8 +49,7 @@ No third-party source code is vendored in this repository (used as dependencies)
 | B. CC BY-SA 4.0 | Most conservative with respect to Wikipedia's share-alike | Restricts reuse/combination; uses a CC license for software artifacts |
 | C. Research-only license (e.g. non-commercial) | Matches the research-preview intent | Not open source; not required by the data terms |
 
-- Recommendation: **Apache-2.0** for code; for weights, **A (Apache-2.0 + attribution)** as first choice, or B to treat share-alike most conservatively.
-  **The final decision is the project owner's.** Consult a professional if needed.
+- **Decision: A — Apache-2.0 for code and for weights/tokenizer, with training-data attribution.** The open question about CC BY-SA share-alike for trained weights remains (see above).
 - In all cases the model card lists data sources, licenses and attribution, and points to FineWeb's removal request process.
 
 ## Attribution (draft)

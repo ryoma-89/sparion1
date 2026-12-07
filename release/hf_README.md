@@ -1,5 +1,5 @@
 ---
-# license: TBD (to be decided before release; see docs/en/licensing.md)
+license: apache-2.0
 language:
 - ja
 - en
@@ -31,7 +31,7 @@ datasets:
 | Context length | 2,048 tokens |
 | Tokenizer | Byte-level BPE, 32,000 vocab, trained on the same ja/en corpus. EOS = id 0, no BOS |
 | Version | v0.1.0 Research Preview |
-| License | Not decided yet ([licensing.md](<GITHUB_REPO_URL>/blob/main/docs/en/licensing.md)) |
+| License | Apache-2.0 (code, weights, tokenizer). Training-data attribution: [licensing.md](<GITHUB_REPO_URL>/blob/main/docs/en/licensing.md) |
 
 **Important**: a development checkpoint trained to 1.415B tokens (step 10794) exists, but it is unevaluated and not included in this release.
 All numbers in this card refer to the 1.0B-token checkpoint (step 7630).

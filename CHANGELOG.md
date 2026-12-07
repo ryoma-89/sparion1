@@ -14,6 +14,8 @@ First public research preview. / 初回の研究用技術プレビュー。
 - Model, training loop, data pipeline, tokenizer training, PyTorch inference, GGUF export for unmodified llama.cpp (DeepSeek-MoE v1 layout, `gpt-4o` pre-tokenizer), evaluation suite.
 - `export_gguf.py` accepts the released `model.safetensors` in addition to training checkpoints.
 
+### License / ライセンス
+- Apache-2.0 for code, model weights and tokenizer, with training-data attribution in NOTICE. / コード・重み・トークナイザーは Apache-2.0。学習データの帰属は NOTICE に記載。
+
 ### Known issues / 既知の問題
 - Repetitive generation (greedy loop rate 0.78), factual errors, weak logic/arithmetic/code. See `docs/en/limitations.md`.
-- License not yet decided. / ライセンス未確定。

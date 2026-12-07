@@ -14,7 +14,7 @@
 | 文脈長 | 2,048 トークン |
 | トークナイザー | byte-level BPE, 語彙 32,000（日英コーパスで独自に学習）。EOS = ID 0, BOS なし |
 | 版 | v0.1.0 Research Preview |
-| ライセンス | 未確定（[licensing.md](docs/ja/licensing.md)） |
+| ライセンス | Apache-2.0（コード・重み・トークナイザー）。学習データの帰属: [licensing.md](docs/ja/licensing.md) |
 
 **重要**: 開発中に 1.415B トークン（step 10794）まで学習したチェックポイントがありますが、未評価のため本リリースには含みません。
 本カードの数値はすべて 1.0B トークン版（step 7630）のものです。

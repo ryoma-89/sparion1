@@ -78,5 +78,6 @@ tests/         Unit tests (run on CPU)
 Code comments and docstrings are mostly in Japanese.
 
 ## License
-**Not decided yet (to be decided before release).** See [Licensing and data attribution](docs/en/licensing.md) for candidates and considerations,
-including attribution for the training data (FineWeb-Edu, FineWeb-2, Wikipedia).
+Source code, model weights and tokenizer are released under the **Apache License 2.0** ([LICENSE](LICENSE)).
+The training data has its own licenses (ODC-By 1.0 for FineWeb-Edu / FineWeb-2, CC BY-SA and GFDL for Wikipedia); see [NOTICE](NOTICE) and
+[Licensing and data attribution](docs/en/licensing.md) for attribution and caveats.

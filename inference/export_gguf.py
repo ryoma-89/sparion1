@@ -41,7 +41,7 @@ def load_sd(ckpt_path):
         with safe_open(ckpt_path, "pt") as f:
             meta = f.metadata()
             sd = {k: f.get_tensor(k).float() for k in f.keys()}
-        return sd, {"config": {"model": json.loads(meta["config"]), "name": "moe-1b-a200m"}}
+        return sd, {"config": {"model": json.loads(meta["config"]), "name": "Sparion1-1B-A200M"}}
     with open(ckpt_path, "rb") as f:
         ck = torch.load(io.BytesIO(f.read()), map_location="cpu", weights_only=False)
     sd = {k.removeprefix("_orig_mod."): v.float() for k, v in ck["model"].items()}

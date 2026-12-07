@@ -17,7 +17,7 @@ datasets:
 - wikimedia/wikipedia
 ---
 
-# Model Card: moe-1b-a200m v0.1.0 (Research Preview, 1.0B-token checkpoint)
+# Model Card: Sparion1-1B-A200M v0.1.0 (Research Preview, 1.0B-token checkpoint)
 
 ## Summary
 | Item | Value |
@@ -31,7 +31,7 @@ datasets:
 | Context length | 2,048 tokens |
 | Tokenizer | Byte-level BPE, 32,000 vocab, trained on the same ja/en corpus. EOS = id 0, no BOS |
 | Version | v0.1.0 Research Preview |
-| License | Apache-2.0 (code, weights, tokenizer). Training-data attribution: [licensing.md](<GITHUB_REPO_URL>/blob/main/docs/en/licensing.md) |
+| License | Apache-2.0 (code, weights, tokenizer). Training-data attribution: [licensing.md](https://github.com/<account>/sparion1/blob/main/docs/en/licensing.md) |
 
 **Important**: a development checkpoint trained to 1.415B tokens (step 10794) exists, but it is unevaluated and not included in this release.
 All numbers in this card refer to the 1.0B-token checkpoint (step 7630).
@@ -51,7 +51,7 @@ All numbers in this card refer to the 1.0B-token checkpoint (step 7630).
 - **Weak logic, arithmetic and code generation**: "12 + 35 =" → "12.56 + 35 = …"; a 3 + 4 apples word problem → "10"; repeats `"""` after a Python docstring.
 - **No instruction following**: text completion only.
 - May generate harmful, biased or personal content (web data; no output filtering).
-Details: [Known issues and limitations](<GITHUB_REPO_URL>/blob/main/docs/en/limitations.md)
+Details: [Known issues and limitations](https://github.com/<account>/sparion1/blob/main/docs/en/limitations.md)
 
 ## Training data
 | Source | Lang | License | Mix | Tokens after cleaning (c1) |
@@ -62,7 +62,7 @@ Details: [Known issues and limitations](<GITHUB_REPO_URL>/blob/main/docs/en/limi
 | English Wikipedia (wikimedia/wikipedia 20231101.en, 2 files) | en | CC BY-SA (3.0/4.0), GFDL | 0.15 | 0.35B |
 
 Preprocessing: NFC normalization, quality filters, script-based language identification, masking of e-mail addresses, phone numbers, card-like numbers and IPv4 addresses, exact deduplication across all sources.
-Details: [Training data and setup](<GITHUB_REPO_URL>/blob/main/docs/en/training.md)
+Details: [Training data and setup](https://github.com/<account>/sparion1/blob/main/docs/en/training.md)
 
 ## Evaluation (1.0B-token checkpoint)
 | Metric | Value | Conditions |
@@ -75,7 +75,7 @@ Details: [Training data and setup](<GITHUB_REPO_URL>/blob/main/docs/en/training.
 | llama.cpp F32 vs PyTorch | top-1 100%, 18/18 greedy 32-token sequences identical | token-id input, CPU |
 | Quantization Q5_K_M / Q4_K_M | PPL ratio 1.002–1.006 / 1.005–1.008 | llama-perplexity vs F32, ja/en 49 × 512 tokens each |
 
-Details and conditions: [Evaluation](<GITHUB_REPO_URL>/blob/main/docs/en/evaluation.md), [Inference benchmarks](<GITHUB_REPO_URL>/blob/main/docs/en/benchmarks.md)
+Details and conditions: [Evaluation](https://github.com/<account>/sparion1/blob/main/docs/en/evaluation.md), [Inference benchmarks](https://github.com/<account>/sparion1/blob/main/docs/en/benchmarks.md)
 
 ## Inference
 - Recommended: **Q5_K_M** (default), **Q4_K_M + `--no-repack`** (low memory, 0.73 GB at runtime), Q8_0 (near-lossless).
@@ -93,18 +93,18 @@ There is no paper. Please cite the repository URL and version (v0.1.0).
 ## Files
 | File | Format | Notes |
 |---|---|---|
-| `moe-1b-a200m-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M (0.75 GB) | **Recommended default** |
-| `moe-1b-a200m-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M (0.65 GB) | **Low memory**, run with `--no-repack` |
-| `moe-1b-a200m-1.0Btok-Q6_K.gguf` | GGUF Q6_K (0.87 GB) | |
-| `moe-1b-a200m-1.0Btok-Q8_0.gguf` | GGUF Q8_0 (1.12 GB) | Near-lossless |
-| `moe-1b-a200m-1.0Btok-F16.gguf` | GGUF F16 (2.11 GB) | |
+| `Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M (0.75 GB) | **Recommended default** |
+| `Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M (0.65 GB) | **Low memory**, run with `--no-repack` |
+| `Sparion1-1B-A200M-1.0Btok-Q6_K.gguf` | GGUF Q6_K (0.87 GB) | |
+| `Sparion1-1B-A200M-1.0Btok-Q8_0.gguf` | GGUF Q8_0 (1.12 GB) | Near-lossless |
+| `Sparion1-1B-A200M-1.0Btok-F16.gguf` | GGUF F16 (2.11 GB) | |
 | `model.safetensors` | PyTorch f32 (4.12 GB) | For the reference implementation in the GitHub repository |
 | `tokenizer.json` / `config.json` / `SHA256SUMS` | | Tokenizer, config, SHA-256 hashes |
 
 ```bash
-llama-completion -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -no-cnv -p "The history of Japan" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -no-cnv -p "The history of Japan" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
 ```
-Code, documentation (English / 日本語) and evaluation results: <GITHUB_REPO_URL>
+Code, documentation (English / 日本語) and evaluation results: https://github.com/<account>/sparion1
 
 ## Training data attribution
 - FineWeb-Edu (HuggingFaceFW/fineweb-edu), ODC-By 1.0, subject to Common Crawl's Terms of Use

@@ -90,9 +90,9 @@ PPL はトークン単位の値なので、トークン分割が異なる条件�
 
 ## 再測定の方法
 ```bash
-llama-bench -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -p 512 -n 128 -t 1,4,8,12,16,20 -r 3 -o json
+llama-bench -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -p 512 -n 128 -t 1,4,8,12,16,20 -r 3 -o json
 llama-perplexity -m <F32 または F16>.gguf -f ppl_ja.txt -c 512 --kl-divergence-base base_ja.kld
-llama-perplexity -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -f ppl_ja.txt -c 512 --kl-divergence-base base_ja.kld --kl-divergence
-python -m inference.compare_llamacpp --gguf moe-1b-a200m-1.0Btok-Q5_K_M.gguf --ref model.safetensors   # LLAMA_CPP_BIN を設定
+llama-perplexity -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -f ppl_ja.txt -c 512 --kl-divergence-base base_ja.kld --kl-divergence
+python -m inference.compare_llamacpp --gguf Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf --ref model.safetensors   # LLAMA_CPP_BIN を設定
 ```
 生の測定結果: `results/v0.1.0/llamacpp/`, `results/v0.1.0/llamacpp_*.json`。

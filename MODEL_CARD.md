@@ -1,6 +1,6 @@
 **English** | [日本語](MODEL_CARD.ja.md)
 
-# Model Card: moe-1b-a200m v0.1.0 (Research Preview, 1.0B-token checkpoint)
+# Model Card: Sparion1-1B-A200M v0.1.0 (Research Preview, 1.0B-token checkpoint)
 
 ## Summary
 | Item | Value |

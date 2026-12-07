@@ -2,6 +2,7 @@
 
 The model runs on **unmodified llama.cpp** (it is converted to the existing DeepSeek-MoE v1 layout) and works CPU-only.
 Verified with llama.cpp commit 845648f (Windows 11, CPU build). Other versions are untested.
+The GGUF metadata `general.name` is the internal development name `m1b_top1` (kept so the files stay identical to the evaluated ones).
 
 ## 1. Build llama.cpp
 ```bash
@@ -18,11 +19,11 @@ In recent llama.cpp, `llama-cli` is conversation-only, so use `llama-completion`
 
 ```bash
 # Recommended default: Q5_K_M
-llama-completion -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -no-cnv -t 12 \
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -no-cnv -t 12 \
   -p "The old lighthouse keeper looked out at the sea and" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
 
 # Low memory: Q4_K_M (with --no-repack, ~0.73 GB at runtime)
-llama-completion -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
   -p "雨の降る夜、古い喫茶店の扉を開けると、" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
 ```
 
@@ -36,7 +37,7 @@ llama-completion -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
 
 ## 3. Server (HTTP API)
 ```bash
-llama-server -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 12
+llama-server -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 12
 curl http://127.0.0.1:8080/completion -d '{"prompt": "The capital of France is", "n_predict": 64, "temperature": 0.7, "top_p": 0.9}'
 ```
 - On the Windows command line, non-ASCII text written directly in `curl -d` may not be sent as UTF-8; use a UTF-8 JSON file (`curl -d @req.json`) or the Python example below.

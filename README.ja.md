@@ -1,6 +1,6 @@
 [English](README.md) | **日本語**
 
-# moe-1b-a200m — v0.1.0 Research Preview
+# Sparion1-1B-A200M — v0.1.0 Research Preview
 
 > **研究用の技術プレビューです。実用的な LLM ではありません。**
 > 文章の反復、誤った事実知識、低い論理・算術・コード生成能力という既知の問題があります（[既知の問題と制限事項](docs/ja/limitations.md)）。
@@ -10,7 +10,7 @@
 目的は「総パラメータは大きく、1 トークンあたりの計算は小さい」MoE のアーキテクチャ・学習効率・CPU 推論効率を、
 単一のコンシューマー GPU とデスクトップ CPU で実測し検証することです。
 
-※ `moe-1b-a200m` は仮の名称です（正式名は公開前に決定）。
+名称の `1B-A200M` は総パラメータ約 1B・活性パラメータ約 200M を表します。
 
 ## 特徴（v0.1.0 公開チェックポイント = 1.0B トークン学習時点）
 
@@ -34,11 +34,11 @@
 
 | ファイル | 形式 | サイズ | 用途 |
 |---|---|---|---|
-| `moe-1b-a200m-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M | 0.75GB | **標準推奨**（精度と速度のバランス） |
-| `moe-1b-a200m-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M | 0.65GB | **省メモリ**（`--no-repack` 推奨） |
-| `moe-1b-a200m-1.0Btok-Q6_K.gguf` | GGUF Q6_K | 0.87GB | |
-| `moe-1b-a200m-1.0Btok-Q8_0.gguf` | GGUF Q8_0 | 1.12GB | ほぼ無損失（F32 比 PPL +0.04%） |
-| `moe-1b-a200m-1.0Btok-F16.gguf` | GGUF F16 | 2.11GB | 量子化の元・検証用 |
+| `Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M | 0.75GB | **標準推奨**（精度と速度のバランス） |
+| `Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M | 0.65GB | **省メモリ**（`--no-repack` 推奨） |
+| `Sparion1-1B-A200M-1.0Btok-Q6_K.gguf` | GGUF Q6_K | 0.87GB | |
+| `Sparion1-1B-A200M-1.0Btok-Q8_0.gguf` | GGUF Q8_0 | 1.12GB | ほぼ無損失（F32 比 PPL +0.04%） |
+| `Sparion1-1B-A200M-1.0Btok-F16.gguf` | GGUF F16 | 2.11GB | 量子化の元・検証用 |
 | `model.safetensors` | PyTorch f32 | 4.12GB | 本リポジトリの PyTorch 実装・評価コード用 |
 | `tokenizer.json`, `config.json`, `SHA256SUMS` | | | トークナイザー・設定・ハッシュ値 |
 
@@ -46,8 +46,8 @@
 
 ```bash
 # llama.cpp をビルド（無改造）。Windows は scripts/build_llamacpp.ps1 も使えます
-llama-completion -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -no-cnv -p "富士山は" -n 64 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
-llama-server -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack --host 127.0.0.1 -c 2048
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -no-cnv -p "富士山は" -n 64 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
+llama-server -m Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf --no-repack --host 127.0.0.1 -c 2048
 ```
 文章補完専用のモデルです（チャットテンプレートはありません）。詳細は [llama.cpp での実行方法](docs/ja/llamacpp.md)。
 

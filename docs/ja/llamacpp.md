@@ -2,6 +2,7 @@
 
 本モデルは **llama.cpp 本体を改造せずに** 動きます（既存の DeepSeek-MoE v1 形式に変換済み）。CPU のみで実行できます。
 動作確認: llama.cpp コミット 845648f（Windows 11, CPU ビルド）。それ以外の版は未確認です。
+GGUF のメタデータ `general.name` は開発時の内部名 `m1b_top1` です（評価したファイルと同一に保つため変更していません）。
 
 ## 1. llama.cpp のビルド
 ```bash
@@ -18,11 +19,11 @@ Windows で Visual Studio 同梱の CMake を使う場合: `scripts/build_llamac
 
 ```bash
 # 標準推奨: Q5_K_M
-llama-completion -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -no-cnv -t 12 \
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -no-cnv -t 12 \
   -p "雨の降る夜、古い喫茶店の扉を開けると、" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
 
 # 省メモリ: Q4_K_M（--no-repack で実行時メモリ約 0.73GB）
-llama-completion -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
   -p "The old lighthouse keeper looked out at the sea and" -n 128 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
 ```
 
@@ -36,7 +37,7 @@ llama-completion -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack -no-cnv -t 12 \
 
 ## 3. サーバー（HTTP API）
 ```bash
-llama-server -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 12
+llama-server -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 12
 curl http://127.0.0.1:8080/completion -d '{"prompt": "The capital of France is", "n_predict": 64, "temperature": 0.7, "top_p": 0.9}'
 ```
 - Windows のコマンドラインで日本語を直接 `curl -d` に書くと UTF-8 として送られず、エラーになることがあります。

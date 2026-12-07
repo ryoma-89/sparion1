@@ -1,6 +1,6 @@
 **English** | [日本語](README.ja.md)
 
-# moe-1b-a200m — v0.1.0 Research Preview
+# Sparion1-1B-A200M — v0.1.0 Research Preview
 
 > **This is a research preview, not a usable assistant or production LLM.**
 > Known issues: repetitive generation, incorrect factual knowledge, and weak logic, arithmetic and code generation ([Known issues and limitations](docs/en/limitations.md)).
@@ -9,7 +9,7 @@
 A research project on a **low-active-parameter sparse Mixture-of-Experts (MoE) language model** for Japanese and English, pretrained **from random initialization**.
 The goal is to measure, on a single consumer GPU and a desktop CPU, how an MoE with many total parameters but little compute per token behaves in terms of architecture, training efficiency and CPU inference efficiency.
 
-`moe-1b-a200m` is a working name; the final name will be decided before release.
+`1B-A200M` in the name stands for ~1B total and ~200M active parameters.
 
 ## Highlights (v0.1.0 released checkpoint = after 1.0B training tokens)
 
@@ -33,11 +33,11 @@ The goal is to measure, on a single consumer GPU and a desktop CPU, how an MoE w
 
 | File | Format | Size | Purpose |
 |---|---|---|---|
-| `moe-1b-a200m-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M | 0.75 GB | **Recommended default** (balance of accuracy and speed) |
-| `moe-1b-a200m-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M | 0.65 GB | **Low memory** (use `--no-repack`) |
-| `moe-1b-a200m-1.0Btok-Q6_K.gguf` | GGUF Q6_K | 0.87 GB | |
-| `moe-1b-a200m-1.0Btok-Q8_0.gguf` | GGUF Q8_0 | 1.12 GB | Near-lossless (PPL +0.04% vs F32) |
-| `moe-1b-a200m-1.0Btok-F16.gguf` | GGUF F16 | 2.11 GB | Source for quantization / verification |
+| `Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf` | GGUF Q5_K_M | 0.75 GB | **Recommended default** (balance of accuracy and speed) |
+| `Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf` | GGUF Q4_K_M | 0.65 GB | **Low memory** (use `--no-repack`) |
+| `Sparion1-1B-A200M-1.0Btok-Q6_K.gguf` | GGUF Q6_K | 0.87 GB | |
+| `Sparion1-1B-A200M-1.0Btok-Q8_0.gguf` | GGUF Q8_0 | 1.12 GB | Near-lossless (PPL +0.04% vs F32) |
+| `Sparion1-1B-A200M-1.0Btok-F16.gguf` | GGUF F16 | 2.11 GB | Source for quantization / verification |
 | `model.safetensors` | PyTorch f32 | 4.12 GB | For this repository's PyTorch implementation and evaluation code |
 | `tokenizer.json`, `config.json`, `SHA256SUMS` | | | Tokenizer, configuration, hashes |
 
@@ -45,8 +45,8 @@ The goal is to measure, on a single consumer GPU and a desktop CPU, how an MoE w
 
 ```bash
 # Build llama.cpp (unmodified). On Windows you can also use scripts/build_llamacpp.ps1
-llama-completion -m moe-1b-a200m-1.0Btok-Q5_K_M.gguf -no-cnv -p "The history of Japan" -n 64 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
-llama-server -m moe-1b-a200m-1.0Btok-Q4_K_M.gguf --no-repack --host 127.0.0.1 -c 2048
+llama-completion -m Sparion1-1B-A200M-1.0Btok-Q5_K_M.gguf -no-cnv -p "The history of Japan" -n 64 --temp 0.7 --top-p 0.9 --top-k 0 --min-p 0
+llama-server -m Sparion1-1B-A200M-1.0Btok-Q4_K_M.gguf --no-repack --host 127.0.0.1 -c 2048
 ```
 This is a text-completion model only (no chat template). See [Running with llama.cpp](docs/en/llamacpp.md).
 

@@ -2,11 +2,14 @@
 
 # Model Card: Sparion1-1B-A200M v0.1.0（Research Preview, 1.0B トークン チェックポイント）
 
+モデルファイル: [https://huggingface.co/ryoma-89/Sparion1-1B-A200M](https://huggingface.co/ryoma-89/Sparion1-1B-A200M)
+
 ## 概要
 | 項目 | 内容 |
 |---|---|
 | 種別 | Decoder-only Transformer, Sparse MoE（Top-1 routed expert 12 個 + 共有 expert 1 個） |
 | パラメータ | 総 1,031,242,752（約 1.03B）／活性 200,770,560（約 200M, 埋め込み 32.8M を含む） |
+| パラメータ数の注意 | GGUF では llama.cpp 互換のため共有 expert を 1,024 → 1,536 にゼロ埋めして保存しているので、Hugging Face 上は約 1.06B と表示されることがあります（出力は同一）。モデル本来のパラメータ数は 1,031,242,752 です。 |
 | 学習 | ランダム初期化からの事前学習のみ（指示学習・RLHF・安全性調整なし） |
 | 学習量 | 1,000,079,360 トークン（step 7630, 1 step = 64 系列 × 2048） |
 | 学習率の状態 | WSD スケジュールの一定区間（1.5e-3）。**減衰（アニーリング）前**の中間チェックポイント |

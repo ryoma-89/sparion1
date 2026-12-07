@@ -29,7 +29,9 @@ The goal is to measure, on a single consumer GPU and a desktop CPU, how an MoE w
   A later development checkpoint trained to 1.415B tokens (step 10794) exists but is **unevaluated and not part of this release**. Do not confuse the two.
 - All numbers are measurements on the single machine described above. **No same-condition comparison with other models has been made, so no superiority over other models is claimed.**
 
-## Released files (for Hugging Face; 1.0B-token checkpoint)
+## Released files (1.0B-token checkpoint)
+
+Model files are on Hugging Face: **[ryoma-89/Sparion1-1B-A200M](https://huggingface.co/ryoma-89/Sparion1-1B-A200M)**
 
 | File | Format | Size | Purpose |
 |---|---|---|---|

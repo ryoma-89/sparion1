@@ -2,11 +2,14 @@
 
 # Model Card: Sparion1-1B-A200M v0.1.0 (Research Preview, 1.0B-token checkpoint)
 
+Model files: [https://huggingface.co/ryoma-89/Sparion1-1B-A200M](https://huggingface.co/ryoma-89/Sparion1-1B-A200M)
+
 ## Summary
 | Item | Value |
 |---|---|
 | Type | Decoder-only Transformer, sparse MoE (Top-1 over 12 routed experts + 1 shared expert) |
 | Parameters | 1,031,242,752 total (~1.03B) / 200,770,560 active (~200M, incl. 32.8M embedding) |
+| Note on counts | The Hub may show ~1.06B for the GGUF files: GGUF stores the shared expert zero-padded from 1,024 to 1,536 for llama.cpp compatibility (outputs identical). The model's own parameter count is 1,031,242,752. |
 | Training | Pretraining only, from random initialization (no instruction tuning, RLHF or safety tuning) |
 | Training tokens | 1,000,079,360 (step 7630; 64 sequences × 2048 tokens per step) |
 | LR state | Constant phase of a WSD schedule (1.5e-3); **intermediate checkpoint before decay/annealing** |
